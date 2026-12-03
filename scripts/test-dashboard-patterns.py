@@ -18,13 +18,24 @@ ROOT = Path(__file__).resolve().parents[1]
 LAYOUT_LEAF_ID = "layout-patterns"
 LAYOUT_PATH = "terms/dashboard/layout-patterns.json"
 TEMPLATE_PATH = "templates/dashboard/dashboard-style-system.json"
-FIELDS = {"layout", "termSkill", "uiSkill", "agentExec", "state", "tokens"}
+FIELDS = {"entry_type", "layout", "termSkill", "uiSkill", "agentExec", "state", "tokens"}
 EXPECTED_PATTERNS = {
     "多彩错列布局": "color-staggered-dashboard",
     "工业分区布局": "industrial-zones-dashboard",
     "中轴观测布局": "axial-observatory-dashboard",
     "玻璃点阵布局": "glass-dot-matrix-dashboard",
     "暖色三栏布局": "warm-three-column-dashboard",
+}
+EXPECTED_VISUAL_STYLES = {
+    "暖调留白型": "warm-minimal",
+    "强对比视觉型": "high-contrast",
+    "极简数据型": "minimal-data",
+    "氛围沉浸型": "immersive-atmosphere",
+    "图卡内容型": "image-led-content",
+    "方格纸玻璃卡 Dashboard": "grid-glass-dashboard",
+    "分组侧边栏 Dashboard": "grouped-sidebar-dashboard",
+    "单深色单强调色 Dashboard": "single-dark-accent-dashboard",
+    "暗底明度分层 Dashboard": "tonal-dark-dashboard",
 }
 NATURAL_QUERIES = {
     "非对称双列，容量圆点独立切换": "color-staggered-dashboard",
@@ -64,11 +75,14 @@ class DashboardPatternsTests(unittest.TestCase):
 
     def test_variants_share_one_leaf_and_one_route(self):
         ids = set(EXPECTED_PATTERNS.values())
+        style_ids = set(EXPECTED_VISUAL_STYLES.values())
         leaves = load("index/leaves.json")["leaves"]
         routes = load("index/runtime.json")["routes"]
-        self.assertTrue(ids.isdisjoint(item["leaf_id"] for item in leaves))
+        self.assertTrue((ids | style_ids).isdisjoint(item["leaf_id"] for item in leaves))
         self.assertEqual(sum(item["leaf_id"] == LAYOUT_LEAF_ID for item in routes), 1)
         self.assertEqual(self.leaf["default_entry_id"], LAYOUT_LEAF_ID)
+        self.assertEqual({self.entries[item]["entry_type"] for item in ids}, {"layout"})
+        self.assertEqual({self.entries[item]["entry_type"] for item in style_ids}, {"visual_style"})
         refs = self.template["pattern_refs"]
         self.assertEqual({ref["entry_id"] for ref in refs}, set(self.patterns))
         self.assertEqual(len(refs), len(self.patterns))
@@ -133,8 +147,10 @@ class DashboardPatternsTests(unittest.TestCase):
             self.assertEqual(action["status"], "needs_confirmation")
         gaps = {item["slot"]: item for item in self.template["source_gaps"]}
         self.assertEqual(gaps[5]["status"], "needs_confirmation")
-        self.assertEqual(set(gaps), {5})
+        self.assertEqual(gaps[6]["status"], "missing")
+        self.assertEqual(set(gaps), {5, 6})
         self.assertEqual(gaps[5]["scope"], "implementation_only")
+        self.assertEqual(gaps[6]["scope"], "source_material")
         self.assertEqual(len(self.patterns), 5)
 
     def test_entry_ranking_precedes_limit_and_preserves_legacy_fallback(self):
@@ -149,7 +165,12 @@ class DashboardPatternsTests(unittest.TestCase):
         result = query("设计一个不模板化的 AI 数据后台")
         layout = next(item for item in result["matches"] if item["leaf_id"] == LAYOUT_LEAF_ID)
         self.assertEqual([item["id"] for item in layout["entries"]], [LAYOUT_LEAF_ID])
-        self.assertIn("minimal-data", [item["leaf_id"] for item in result["matches"]])
+        self.assertEqual(layout["entries"][0]["entry_type"], "overview")
+
+    def test_visual_styles_share_the_layout_leaf(self):
+        result = query("暖调留白和极简数据 Dashboard", "--max-entries", "2")
+        layout = next(item for item in result["matches"] if item["leaf_id"] == LAYOUT_LEAF_ID)
+        self.assertEqual({item["id"] for item in layout["entries"]}, {"warm-minimal", "minimal-data"})
 
     def test_combined_request_keeps_both_named_variants(self):
         result = query("比较工业分区布局与暖色三栏布局", "--max-entries", "2")
@@ -170,7 +191,8 @@ class DashboardPatternsTests(unittest.TestCase):
                 shutil.copytree(ROOT / name, target / name, ignore=shutil.ignore_patterns("__pycache__"))
             authored = target / LAYOUT_PATH
             document = json.loads(authored.read_text())
-            document["entries"][-1]["aliases"].append("专属三栏回归别名")
+            warm_entry = next(item for item in document["entries"] if item["id"] == "warm-three-column-dashboard")
+            warm_entry["aliases"].append("专属三栏回归别名")
             authored.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n")
             original = authored.read_bytes()
             command = [sys.executable, str(target / "scripts/bootstrap-progressive-content.py")]

@@ -765,48 +765,6 @@
       "provider": "GPUIX"
     },
     {
-      "leaf_id": "grid-glass-dashboard",
-      "title": "方格纸玻璃卡 Dashboard",
-      "keywords": [
-        "方格纸玻璃卡 Dashboard",
-        "dashboard",
-        "后台",
-        "grid-glass-dashboard"
-      ],
-      "path": "terms/dashboard/grid-glass-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "entry_count": 1,
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "do_not_generalize": false
-    },
-    {
-      "leaf_id": "grouped-sidebar-dashboard",
-      "title": "分组侧边栏 Dashboard",
-      "keywords": [
-        "分组侧边栏 Dashboard",
-        "dashboard",
-        "后台",
-        "grouped-sidebar-dashboard"
-      ],
-      "path": "terms/dashboard/grouped-sidebar-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "entry_count": 1,
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "do_not_generalize": false
-    },
-    {
       "leaf_id": "gsap-core",
       "title": "GSAP Core",
       "keywords": [
@@ -967,27 +925,6 @@
       "provider": "GSAP"
     },
     {
-      "leaf_id": "high-contrast",
-      "title": "强对比视觉型",
-      "keywords": [
-        "强对比视觉型",
-        "dashboard",
-        "后台",
-        "high-contrast"
-      ],
-      "path": "terms/dashboard/high-contrast.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "entry_count": 1,
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "do_not_generalize": false
-    },
-    {
       "leaf_id": "icon-morph",
       "title": "图标变形",
       "keywords": [
@@ -1023,48 +960,6 @@
       "intent_ids": [
         "design-idempotency",
         "diagnose-duplicate"
-      ],
-      "scope": "general",
-      "do_not_generalize": false
-    },
-    {
-      "leaf_id": "image-led-content",
-      "title": "图卡内容型",
-      "keywords": [
-        "图卡内容型",
-        "dashboard",
-        "后台",
-        "image-led-content"
-      ],
-      "path": "terms/dashboard/image-led-content.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "entry_count": 1,
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "do_not_generalize": false
-    },
-    {
-      "leaf_id": "immersive-atmosphere",
-      "title": "氛围沉浸型",
-      "keywords": [
-        "氛围沉浸型",
-        "dashboard",
-        "后台",
-        "immersive-atmosphere"
-      ],
-      "path": "terms/dashboard/immersive-atmosphere.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "entry_count": 1,
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
       ],
       "scope": "general",
       "do_not_generalize": false
@@ -1179,7 +1074,7 @@
     },
     {
       "leaf_id": "layout-patterns",
-      "title": "高级布局模式",
+      "title": "Dashboard 布局与视觉模式",
       "keywords": [
         "高级布局模式",
         "dashboard",
@@ -1215,13 +1110,32 @@
         "暖色三栏",
         "三栏控制台",
         "卧室房间联动",
-        "模式单位同步"
+        "模式单位同步",
+        "warm-minimal",
+        "暖调留白型",
+        "high-contrast",
+        "强对比视觉型",
+        "minimal-data",
+        "极简数据型",
+        "immersive-atmosphere",
+        "氛围沉浸型",
+        "image-led-content",
+        "图卡内容型",
+        "grid-glass-dashboard",
+        "方格纸玻璃卡 Dashboard",
+        "grouped-sidebar-dashboard",
+        "分组侧边栏 Dashboard",
+        "single-dark-accent-dashboard",
+        "单深色单强调色 Dashboard",
+        "tonal-dark-dashboard",
+        "暗底明度分层 Dashboard",
+        "Dashboard 布局与视觉模式"
       ],
       "path": "terms/dashboard/layout-patterns.json",
       "domain_id": "digital-product-uiux",
       "subdomain_id": "dashboard-design",
       "knowledge_type": "pattern",
-      "entry_count": 6,
+      "entry_count": 15,
       "intent_ids": [
         "design-dashboard",
         "audit-dashboard"
@@ -1418,27 +1332,6 @@
       "entry_count": 1,
       "intent_ids": [
         "write-image-prompt"
-      ],
-      "scope": "general",
-      "do_not_generalize": false
-    },
-    {
-      "leaf_id": "minimal-data",
-      "title": "极简数据型",
-      "keywords": [
-        "极简数据型",
-        "dashboard",
-        "后台",
-        "minimal-data"
-      ],
-      "path": "terms/dashboard/minimal-data.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "entry_count": 1,
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
       ],
       "scope": "general",
       "do_not_generalize": false
@@ -1849,27 +1742,6 @@
       "do_not_generalize": false
     },
     {
-      "leaf_id": "single-dark-accent-dashboard",
-      "title": "单深色单强调色 Dashboard",
-      "keywords": [
-        "单深色单强调色 Dashboard",
-        "dashboard",
-        "后台",
-        "single-dark-accent-dashboard"
-      ],
-      "path": "terms/dashboard/single-dark-accent-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "entry_count": 1,
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "do_not_generalize": false
-    },
-    {
       "leaf_id": "skeleton-shimmer",
       "title": "Shimmer 骨架落位",
       "keywords": [
@@ -2197,27 +2069,6 @@
       "do_not_generalize": false
     },
     {
-      "leaf_id": "tonal-dark-dashboard",
-      "title": "暗底明度分层 Dashboard",
-      "keywords": [
-        "暗底明度分层 Dashboard",
-        "dashboard",
-        "后台",
-        "tonal-dark-dashboard"
-      ],
-      "path": "terms/dashboard/tonal-dark-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "entry_count": 1,
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "do_not_generalize": false
-    },
-    {
       "leaf_id": "tool-parameters",
       "title": "工具参数适配",
       "keywords": [
@@ -2298,27 +2149,6 @@
       "intent_ids": [
         "write-video-prompt",
         "audit-video-prompt"
-      ],
-      "scope": "general",
-      "do_not_generalize": false
-    },
-    {
-      "leaf_id": "warm-minimal",
-      "title": "暖调留白型",
-      "keywords": [
-        "暖调留白型",
-        "dashboard",
-        "后台",
-        "warm-minimal"
-      ],
-      "path": "terms/dashboard/warm-minimal.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "entry_count": 1,
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
       ],
       "scope": "general",
       "do_not_generalize": false

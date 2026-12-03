@@ -1792,84 +1792,6 @@
       ]
     },
     {
-      "leaf_id": "grid-glass-dashboard",
-      "entry_id": "grid-glass-dashboard",
-      "path": "terms/dashboard/grid-glass-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "provider": null,
-      "fields": {
-        "name": "方格纸玻璃卡 Dashboard",
-        "aliases": [],
-        "plain_language": "用 44px 方格纸做底，让半透明白玻璃卡透出底层网格，指标按数值形成阶梯。",
-        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
-      },
-      "retrieval": {},
-      "source_question": [],
-      "reusable_fields": [],
-      "contract_ref": null,
-      "composition": {},
-      "required_fields": [],
-      "search_phrases": [
-        {
-          "field": "plain_language",
-          "text": "用 44px 方格纸做底"
-        },
-        {
-          "field": "plain_language",
-          "text": "让半透明白玻璃卡透出底层网格"
-        },
-        {
-          "field": "plain_language",
-          "text": "指标按数值形成阶梯"
-        }
-      ]
-    },
-    {
-      "leaf_id": "grouped-sidebar-dashboard",
-      "entry_id": "grouped-sidebar-dashboard",
-      "path": "terms/dashboard/grouped-sidebar-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "provider": null,
-      "fields": {
-        "name": "分组侧边栏 Dashboard",
-        "aliases": [],
-        "plain_language": "把导航拆成三组并用大留白分隔，主区用超大细体字、三组数字和横向比例条建立节奏。",
-        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
-      },
-      "retrieval": {},
-      "source_question": [],
-      "reusable_fields": [],
-      "contract_ref": null,
-      "composition": {},
-      "required_fields": [],
-      "search_phrases": [
-        {
-          "field": "plain_language",
-          "text": "把导航拆成三组并用大留白分隔"
-        },
-        {
-          "field": "plain_language",
-          "text": "主区用超大细体字"
-        },
-        {
-          "field": "plain_language",
-          "text": "三组数字和横向比例条建立节奏"
-        }
-      ]
-    },
-    {
       "leaf_id": "gsap-core",
       "entry_id": "gsap-core",
       "path": "terms/animation-tool-adapter/gsap-core.json",
@@ -2180,41 +2102,6 @@
       ]
     },
     {
-      "leaf_id": "high-contrast",
-      "entry_id": "high-contrast",
-      "path": "terms/dashboard/high-contrast.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "provider": null,
-      "fields": {
-        "name": "强对比视觉型",
-        "aliases": [],
-        "plain_language": "一张主卡占据视觉中心，用高饱和对比和大数字建立层级。",
-        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
-      },
-      "retrieval": {},
-      "source_question": [],
-      "reusable_fields": [],
-      "contract_ref": null,
-      "composition": {},
-      "required_fields": [],
-      "search_phrases": [
-        {
-          "field": "plain_language",
-          "text": "一张主卡占据视觉中心"
-        },
-        {
-          "field": "plain_language",
-          "text": "用高饱和对比和大数字建立层级"
-        }
-      ]
-    },
-    {
       "leaf_id": "icon-morph",
       "entry_id": "icon-morph",
       "path": "terms/interaction/continuous/icon-morph.json",
@@ -2331,80 +2218,6 @@
         {
           "field": "plain_language",
           "text": "并发响应和结果关联定义重复处理"
-        }
-      ]
-    },
-    {
-      "leaf_id": "image-led-content",
-      "entry_id": "image-led-content",
-      "path": "terms/dashboard/image-led-content.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "provider": null,
-      "fields": {
-        "name": "图卡内容型",
-        "aliases": [],
-        "plain_language": "让真实图片成为主角，文字叠加且只保留一个强调色。",
-        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
-      },
-      "retrieval": {},
-      "source_question": [],
-      "reusable_fields": [],
-      "contract_ref": null,
-      "composition": {},
-      "required_fields": [],
-      "search_phrases": [
-        {
-          "field": "plain_language",
-          "text": "让真实图片成为主角"
-        },
-        {
-          "field": "plain_language",
-          "text": "文字叠加且只保留一个强调色"
-        }
-      ]
-    },
-    {
-      "leaf_id": "immersive-atmosphere",
-      "entry_id": "immersive-atmosphere",
-      "path": "terms/dashboard/immersive-atmosphere.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "provider": null,
-      "fields": {
-        "name": "氛围沉浸型",
-        "aliases": [],
-        "plain_language": "深色底、雾面渐变、玻璃卡片和轻微动态光斑。",
-        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
-      },
-      "retrieval": {},
-      "source_question": [],
-      "reusable_fields": [],
-      "contract_ref": null,
-      "composition": {},
-      "required_fields": [],
-      "search_phrases": [
-        {
-          "field": "plain_language",
-          "text": "深色底"
-        },
-        {
-          "field": "plain_language",
-          "text": "雾面渐变"
-        },
-        {
-          "field": "plain_language",
-          "text": "玻璃卡片和轻微动态光斑"
         }
       ]
     },
@@ -3064,6 +2877,353 @@
       ]
     },
     {
+      "leaf_id": "layout-patterns",
+      "entry_id": "warm-minimal",
+      "path": "terms/dashboard/layout-patterns.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "dashboard-design",
+      "intent_ids": [
+        "design-dashboard",
+        "audit-dashboard"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "暖调留白型",
+        "aliases": [],
+        "plain_language": "奶油底色、单一黄色强调、细边框和弱阴影，保留呼吸感。",
+        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "奶油底色"
+        },
+        {
+          "field": "plain_language",
+          "text": "单一黄色强调"
+        },
+        {
+          "field": "plain_language",
+          "text": "细边框和弱阴影"
+        },
+        {
+          "field": "plain_language",
+          "text": "保留呼吸感"
+        }
+      ]
+    },
+    {
+      "leaf_id": "layout-patterns",
+      "entry_id": "high-contrast",
+      "path": "terms/dashboard/layout-patterns.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "dashboard-design",
+      "intent_ids": [
+        "design-dashboard",
+        "audit-dashboard"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "强对比视觉型",
+        "aliases": [],
+        "plain_language": "一张主卡占据视觉中心，用高饱和对比和大数字建立层级。",
+        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "一张主卡占据视觉中心"
+        },
+        {
+          "field": "plain_language",
+          "text": "用高饱和对比和大数字建立层级"
+        }
+      ]
+    },
+    {
+      "leaf_id": "layout-patterns",
+      "entry_id": "minimal-data",
+      "path": "terms/dashboard/layout-patterns.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "dashboard-design",
+      "intent_ids": [
+        "design-dashboard",
+        "audit-dashboard"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "极简数据型",
+        "aliases": [],
+        "plain_language": "以灰阶和一个强调色组织数据，去网格线和多余标签。",
+        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "以灰阶和一个强调色组织数据"
+        },
+        {
+          "field": "plain_language",
+          "text": "去网格线和多余标签"
+        }
+      ]
+    },
+    {
+      "leaf_id": "layout-patterns",
+      "entry_id": "immersive-atmosphere",
+      "path": "terms/dashboard/layout-patterns.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "dashboard-design",
+      "intent_ids": [
+        "design-dashboard",
+        "audit-dashboard"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "氛围沉浸型",
+        "aliases": [],
+        "plain_language": "深色底、雾面渐变、玻璃卡片和轻微动态光斑。",
+        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "深色底"
+        },
+        {
+          "field": "plain_language",
+          "text": "雾面渐变"
+        },
+        {
+          "field": "plain_language",
+          "text": "玻璃卡片和轻微动态光斑"
+        }
+      ]
+    },
+    {
+      "leaf_id": "layout-patterns",
+      "entry_id": "image-led-content",
+      "path": "terms/dashboard/layout-patterns.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "dashboard-design",
+      "intent_ids": [
+        "design-dashboard",
+        "audit-dashboard"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "图卡内容型",
+        "aliases": [],
+        "plain_language": "让真实图片成为主角，文字叠加且只保留一个强调色。",
+        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "让真实图片成为主角"
+        },
+        {
+          "field": "plain_language",
+          "text": "文字叠加且只保留一个强调色"
+        }
+      ]
+    },
+    {
+      "leaf_id": "layout-patterns",
+      "entry_id": "grid-glass-dashboard",
+      "path": "terms/dashboard/layout-patterns.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "dashboard-design",
+      "intent_ids": [
+        "design-dashboard",
+        "audit-dashboard"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "方格纸玻璃卡 Dashboard",
+        "aliases": [],
+        "plain_language": "用 44px 方格纸做底，让半透明白玻璃卡透出底层网格，指标按数值形成阶梯。",
+        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "用 44px 方格纸做底"
+        },
+        {
+          "field": "plain_language",
+          "text": "让半透明白玻璃卡透出底层网格"
+        },
+        {
+          "field": "plain_language",
+          "text": "指标按数值形成阶梯"
+        }
+      ]
+    },
+    {
+      "leaf_id": "layout-patterns",
+      "entry_id": "grouped-sidebar-dashboard",
+      "path": "terms/dashboard/layout-patterns.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "dashboard-design",
+      "intent_ids": [
+        "design-dashboard",
+        "audit-dashboard"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "分组侧边栏 Dashboard",
+        "aliases": [],
+        "plain_language": "把导航拆成三组并用大留白分隔，主区用超大细体字、三组数字和横向比例条建立节奏。",
+        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "把导航拆成三组并用大留白分隔"
+        },
+        {
+          "field": "plain_language",
+          "text": "主区用超大细体字"
+        },
+        {
+          "field": "plain_language",
+          "text": "三组数字和横向比例条建立节奏"
+        }
+      ]
+    },
+    {
+      "leaf_id": "layout-patterns",
+      "entry_id": "single-dark-accent-dashboard",
+      "path": "terms/dashboard/layout-patterns.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "dashboard-design",
+      "intent_ids": [
+        "design-dashboard",
+        "audit-dashboard"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "单深色单强调色 Dashboard",
+        "aliases": [],
+        "plain_language": "整页只保留一条深色侧边栏和一个强调色，当前项、主按钮和命中图表共享同一强调色。",
+        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "整页只保留一条深色侧边栏和一个强调色"
+        },
+        {
+          "field": "plain_language",
+          "text": "当前项"
+        },
+        {
+          "field": "plain_language",
+          "text": "主按钮和命中图表共享同一强调色"
+        }
+      ]
+    },
+    {
+      "leaf_id": "layout-patterns",
+      "entry_id": "tonal-dark-dashboard",
+      "path": "terms/dashboard/layout-patterns.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "dashboard-design",
+      "intent_ids": [
+        "design-dashboard",
+        "audit-dashboard"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "暗底明度分层 Dashboard",
+        "aliases": [],
+        "plain_language": "近黑底上只用明度区分卡片层级，不画描边；主读数放大，日期用圆点阵列表达。",
+        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "近黑底上只用明度区分卡片层级"
+        },
+        {
+          "field": "plain_language",
+          "text": "不画描边"
+        },
+        {
+          "field": "plain_language",
+          "text": "主读数放大"
+        },
+        {
+          "field": "plain_language",
+          "text": "日期用圆点阵列表达"
+        }
+      ]
+    },
+    {
       "leaf_id": "liquid-adhesion-drag",
       "entry_id": "liquid-adhesion-drag",
       "path": "terms/visual-effects/liquid-adhesion-drag.json",
@@ -3431,41 +3591,6 @@
         {
           "field": "when_to_use",
           "text": "角色周边和材质迁移"
-        }
-      ]
-    },
-    {
-      "leaf_id": "minimal-data",
-      "entry_id": "minimal-data",
-      "path": "terms/dashboard/minimal-data.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "provider": null,
-      "fields": {
-        "name": "极简数据型",
-        "aliases": [],
-        "plain_language": "以灰阶和一个强调色组织数据，去网格线和多余标签。",
-        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
-      },
-      "retrieval": {},
-      "source_question": [],
-      "reusable_fields": [],
-      "contract_ref": null,
-      "composition": {},
-      "required_fields": [],
-      "search_phrases": [
-        {
-          "field": "plain_language",
-          "text": "以灰阶和一个强调色组织数据"
-        },
-        {
-          "field": "plain_language",
-          "text": "去网格线和多余标签"
         }
       ]
     },
@@ -4427,45 +4552,6 @@
       ]
     },
     {
-      "leaf_id": "single-dark-accent-dashboard",
-      "entry_id": "single-dark-accent-dashboard",
-      "path": "terms/dashboard/single-dark-accent-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "provider": null,
-      "fields": {
-        "name": "单深色单强调色 Dashboard",
-        "aliases": [],
-        "plain_language": "整页只保留一条深色侧边栏和一个强调色，当前项、主按钮和命中图表共享同一强调色。",
-        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
-      },
-      "retrieval": {},
-      "source_question": [],
-      "reusable_fields": [],
-      "contract_ref": null,
-      "composition": {},
-      "required_fields": [],
-      "search_phrases": [
-        {
-          "field": "plain_language",
-          "text": "整页只保留一条深色侧边栏和一个强调色"
-        },
-        {
-          "field": "plain_language",
-          "text": "当前项"
-        },
-        {
-          "field": "plain_language",
-          "text": "主按钮和命中图表共享同一强调色"
-        }
-      ]
-    },
-    {
       "leaf_id": "skeleton-shimmer",
       "entry_id": "skeleton-shimmer",
       "path": "terms/interaction/skeleton-shimmer.json",
@@ -5223,49 +5309,6 @@
       ]
     },
     {
-      "leaf_id": "tonal-dark-dashboard",
-      "entry_id": "tonal-dark-dashboard",
-      "path": "terms/dashboard/tonal-dark-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "provider": null,
-      "fields": {
-        "name": "暗底明度分层 Dashboard",
-        "aliases": [],
-        "plain_language": "近黑底上只用明度区分卡片层级，不画描边；主读数放大，日期用圆点阵列表达。",
-        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
-      },
-      "retrieval": {},
-      "source_question": [],
-      "reusable_fields": [],
-      "contract_ref": null,
-      "composition": {},
-      "required_fields": [],
-      "search_phrases": [
-        {
-          "field": "plain_language",
-          "text": "近黑底上只用明度区分卡片层级"
-        },
-        {
-          "field": "plain_language",
-          "text": "不画描边"
-        },
-        {
-          "field": "plain_language",
-          "text": "主读数放大"
-        },
-        {
-          "field": "plain_language",
-          "text": "日期用圆点阵列表达"
-        }
-      ]
-    },
-    {
       "leaf_id": "tool-parameters",
       "entry_id": "tool-parameters",
       "path": "terms/tool-adapter/tool-parameters.json",
@@ -5599,49 +5642,6 @@
         {
           "field": "when_to_use",
           "text": "文生视频和分镜生成"
-        }
-      ]
-    },
-    {
-      "leaf_id": "warm-minimal",
-      "entry_id": "warm-minimal",
-      "path": "terms/dashboard/warm-minimal.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "provider": null,
-      "fields": {
-        "name": "暖调留白型",
-        "aliases": [],
-        "plain_language": "奶油底色、单一黄色强调、细边框和弱阴影，保留呼吸感。",
-        "when_to_use": "Dashboard 需要有明确审美方向且避免模板化"
-      },
-      "retrieval": {},
-      "source_question": [],
-      "reusable_fields": [],
-      "contract_ref": null,
-      "composition": {},
-      "required_fields": [],
-      "search_phrases": [
-        {
-          "field": "plain_language",
-          "text": "奶油底色"
-        },
-        {
-          "field": "plain_language",
-          "text": "单一黄色强调"
-        },
-        {
-          "field": "plain_language",
-          "text": "细边框和弱阴影"
-        },
-        {
-          "field": "plain_language",
-          "text": "保留呼吸感"
         }
       ]
     }

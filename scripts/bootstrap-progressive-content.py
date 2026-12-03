@@ -417,7 +417,8 @@ add_leaf(
     ["design-gesture", "implement-gesture", "audit-gesture"],
 )
 
-# Dashboard terms and reusable style template.
+# Dashboard style directions and reusable style template. These directions are
+# indexed as entries in the shared Dashboard leaf below, not as one leaf each.
 dashboard_entries = {
     "warm-minimal": ("暖调留白型", "奶油底色、单一黄色强调、细边框和弱阴影，保留呼吸感。", ["#F7F3EA", "一个主强调色", "圆角克制", "弱阴影"]),
     "high-contrast": ("强对比视觉型", "一张主卡占据视觉中心，用高饱和对比和大数字建立层级。", ["主卡占视觉中心", "硬阴影", "大数字", "非对称"]),
@@ -430,11 +431,9 @@ dashboard_entries = {
     "single-dark-accent-dashboard": ("单深色单强调色 Dashboard", "整页只保留一条深色侧边栏和一个强调色，当前项、主按钮和命中图表共享同一强调色。", ["唯一深色侧边栏", "单一强调色", "侧栏底部强调色卡片", "其余区域保持浅色"]),
     "tonal-dark-dashboard": ("暗底明度分层 Dashboard", "近黑底上只用明度区分卡片层级，不画描边；主读数放大，日期用圆点阵列表达。", ["近黑底", "卡片亮一档", "无描边", "超大主读数", "圆点阵列+斜纹空格"]),
 }
-for leaf_id, (name, plain, params) in dashboard_entries.items():
-    add_leaf(f"terms/dashboard/{leaf_id}.json", leaf_id, "digital-product-uiux", "dashboard-design", name, "pattern", [entry(leaf_id, name, plain, "Dashboard 需要有明确审美方向且避免模板化", params, ["design-tokens", "layout-patterns"], ["不要所有卡片一样大", "不要默认蓝紫渐变", "不要模板化侧边栏+四张 KPI 卡"])], ["design-dashboard", "audit-dashboard"])
 
-# Dashboard recipes that need their own routing leaf because each one changes
-# the page's primary visual judgment. Keep them separate from generic tokens.
+# Dashboard recipes share one routing leaf. The entry type keeps layout variants
+# distinct from visual directions after they are loaded together.
 
 # Visual effects are implementation-sensitive: load the performance and
 # degradation contract together with the visual recipe.
@@ -724,6 +723,7 @@ dump(DASHBOARD_STYLE_TEMPLATE_PATH, {
     "style_directions": [{"id": k, "name": v[0], "rule": v[1], "tokens": v[2]} for k, v in dashboard_entries.items()],
     "output_contract": ["页面结构", "色彩规范", "组件规范", "可直接给 AI 的提示词"],
     "field_contract": {
+        "entry_type": "条目角色；layout 表示布局变体，visual_style 表示视觉方向",
         "layout": "布局名称与信息结构；不新增同义叶子",
         "termSkill": "专业术语与结构关系；引用现有分类",
         "uiSkill": "视觉层级、栅格、材质、排版；不负责修改业务状态",
@@ -759,6 +759,13 @@ dump(DASHBOARD_STYLE_TEMPLATE_PATH, {
             "entry_id": "warm-three-column-dashboard",
             "missing": "完整点击逻辑、模式与单位映射；仅在实际实现时确认，不阻塞现有素材整理",
             "scope": "implementation_only"
+        },
+        {
+            "slot": 6,
+            "status": "missing",
+            "missing": "第六个 Dashboard 的三层提示词原文",
+            "policy": "不创建空条目、不生成虚构案例，收到原文后追加到 layout-patterns 叶子",
+            "scope": "source_material"
         }
     ],
     "pattern_refs": [

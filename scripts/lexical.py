@@ -90,6 +90,8 @@ def select_entries(query: str, entries: list[dict], limit: int, margin: int, def
         if default_entry_id:
             return [item for item in entries if item["id"] == default_entry_id][:limit]
         return entries[:limit]
+    if default_entry_id and not any(item[0] for item in ranked):
+        return [item for item in entries if item["id"] == default_entry_id][:limit]
     ranked.sort(key=lambda item: (-item[0], -item[1], item[2]))
     if ranked[0][0]:
         selected = [item for item in ranked if item[0]]

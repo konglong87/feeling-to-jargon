@@ -6,7 +6,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/19%20domains-indexed-20a464" alt="19 domains indexed">
-  <img src="https://img.shields.io/badge/105%20leaf%20packages-progressive-6d5dfc" alt="105 progressive leaf packages">
+  <img src="https://img.shields.io/badge/96%20leaf%20packages-progressive-6d5dfc" alt="96 progressive leaf packages">
   <img src="https://img.shields.io/badge/npx-first-f59e0b" alt="npx first">
   <img src="https://img.shields.io/badge/LLM-on--demand-111827" alt="LLM on demand">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111827" alt="MIT License"></a>
@@ -100,7 +100,7 @@ CLI 使用有限词法与组合证据，不是向量或 LLM 语义检索。分�
 
 默认最多 3 个子域、每子域 3 个意图、8 个叶子、每叶子 30 条，另有 **24,000 字符的知识正文预算**。该预算按 `matches + dependencies` 的紧凑 JSON 计数，不是 token 或整个响应上限。解释、交付和 trace 是额外开销，评测同时统计完整输出字符数。必需组合放不下时返回 `needs_staging`，不截掉性能、降级或减少动态约束。CLI 数量/字符选项只能收紧默认预算。
 
-规模保持 **19 个领域、105 个叶子**，新增的是生成的条目检索投影和 **4 个场景流程**，不是更多分类。
+规模保持 **19 个领域、96 个叶子**，新增的是生成的条目检索投影和 **4 个场景流程**。Dashboard 的布局与视觉方向共用一个模式叶子，通过条目类型区分，不再为同一家族重复建立叶子。
 
 ## 场景快路径与交付
 
@@ -212,10 +212,11 @@ scripts/bootstrap-progressive-content.py # 可重复生成内容与索引
 | 中轴观测布局 | 队列、读数、星图和曲线共享目标与时间 | 原文已提供 |
 | 玻璃点阵布局 | 月份与指标共享状态；点 8 月评分回到 8 月 | 原文已提供 |
 | 暖色三栏布局 | 已知视觉可复用；房间联动与模式/单位同步保留为建议 | 视觉已提供，交互为建议 |
+| 第六个布局 | 等待三层提示词原文，不创建空条目或虚构案例 | 原文缺失 |
 
 具体查询先在叶子内部排序，再应用 `--max-entries` 限额；未指定变体时只返回概览。同分路由不再因为条目合并而降权。
 
-每条提供 `layout / termSkill / uiSkill / agentExec / state / tokens`，并区分原文信息与建议的状态建模。本轮按已有的 **5 种布局**完成素材整理，不设额外案例补齐项。各例参数仅在自身示例内有效；建议交互的具体业务规则仅在实际实现时确认。
+布局条目提供 `layout / termSkill / uiSkill / agentExec / state / tokens`，视觉方向条目复用同一个 `layout-patterns` 叶子并通过 `entry_type=visual_style` 区分。这样 Dashboard 只有一个模式索引，查询时仍可按具体条目限量返回。当前有 **5 种已提供布局**，第 6 条等待原始三层提示词，收到后直接追加到同一叶子。各例参数仅在自身示例内有效；建议交互的具体业务规则仅在实际实现时确认。
 
 ```bash
 python3 scripts/query-index.py "工业分区布局" --max-entries 1

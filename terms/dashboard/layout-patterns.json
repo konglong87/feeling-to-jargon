@@ -3,7 +3,7 @@
   "leaf_id": "layout-patterns",
   "domain_id": "digital-product-uiux",
   "subdomain_id": "dashboard-design",
-  "title": "高级布局模式",
+  "title": "Dashboard 布局与视觉模式",
   "knowledge_type": "pattern",
   "scope": "general",
   "status": "published",
@@ -36,7 +36,8 @@
         "Dashboard三层规范",
         "术语视觉执行分层"
       ],
-      "contract_ref": "templates/dashboard/dashboard-style-system.json"
+      "contract_ref": "templates/dashboard/dashboard-style-system.json",
+      "entry_type": "overview"
     },
     {
       "id": "color-staggered-dashboard",
@@ -150,7 +151,8 @@
       "composition": {
         "exclusive_group": "dashboard-primary-layout",
         "alternatives_allowed": true
-      }
+      },
+      "entry_type": "layout"
     },
     {
       "id": "industrial-zones-dashboard",
@@ -282,7 +284,8 @@
       "composition": {
         "exclusive_group": "dashboard-primary-layout",
         "alternatives_allowed": true
-      }
+      },
+      "entry_type": "layout"
     },
     {
       "id": "axial-observatory-dashboard",
@@ -401,7 +404,8 @@
       "composition": {
         "exclusive_group": "dashboard-primary-layout",
         "alternatives_allowed": true
-      }
+      },
+      "entry_type": "layout"
     },
     {
       "id": "glass-dot-matrix-dashboard",
@@ -530,7 +534,8 @@
       "composition": {
         "exclusive_group": "dashboard-primary-layout",
         "alternatives_allowed": true
-      }
+      },
+      "entry_type": "layout"
     },
     {
       "id": "warm-three-column-dashboard",
@@ -648,8 +653,215 @@
       "composition": {
         "exclusive_group": "dashboard-primary-layout",
         "alternatives_allowed": true
-      }
+      },
+      "entry_type": "layout"
+    },
+    {
+      "id": "warm-minimal",
+      "name": "暖调留白型",
+      "plain_language": "奶油底色、单一黄色强调、细边框和弱阴影，保留呼吸感。",
+      "when_to_use": "Dashboard 需要有明确审美方向且避免模板化",
+      "parameters": [
+        "#F7F3EA",
+        "一个主强调色",
+        "圆角克制",
+        "弱阴影"
+      ],
+      "related": [
+        "design-tokens",
+        "layout-patterns"
+      ],
+      "constraints": [
+        "不要所有卡片一样大",
+        "不要默认蓝紫渐变",
+        "不要模板化侧边栏+四张 KPI 卡"
+      ],
+      "aliases": [],
+      "entry_type": "visual_style"
+    },
+    {
+      "id": "high-contrast",
+      "name": "强对比视觉型",
+      "plain_language": "一张主卡占据视觉中心，用高饱和对比和大数字建立层级。",
+      "when_to_use": "Dashboard 需要有明确审美方向且避免模板化",
+      "parameters": [
+        "主卡占视觉中心",
+        "硬阴影",
+        "大数字",
+        "非对称"
+      ],
+      "related": [
+        "design-tokens",
+        "layout-patterns"
+      ],
+      "constraints": [
+        "不要所有卡片一样大",
+        "不要默认蓝紫渐变",
+        "不要模板化侧边栏+四张 KPI 卡"
+      ],
+      "aliases": [],
+      "entry_type": "visual_style"
+    },
+    {
+      "id": "minimal-data",
+      "name": "极简数据型",
+      "plain_language": "以灰阶和一个强调色组织数据，去网格线和多余标签。",
+      "when_to_use": "Dashboard 需要有明确审美方向且避免模板化",
+      "parameters": [
+        "灰阶为主",
+        "胶囊柱状图",
+        "标签精简"
+      ],
+      "related": [
+        "design-tokens",
+        "layout-patterns"
+      ],
+      "constraints": [
+        "不要所有卡片一样大",
+        "不要默认蓝紫渐变",
+        "不要模板化侧边栏+四张 KPI 卡"
+      ],
+      "aliases": [],
+      "entry_type": "visual_style"
+    },
+    {
+      "id": "immersive-atmosphere",
+      "name": "氛围沉浸型",
+      "plain_language": "深色底、雾面渐变、玻璃卡片和轻微动态光斑。",
+      "when_to_use": "Dashboard 需要有明确审美方向且避免模板化",
+      "parameters": [
+        "GPU 负载预算",
+        "移动端降级",
+        "模糊光斑"
+      ],
+      "related": [
+        "design-tokens",
+        "layout-patterns"
+      ],
+      "constraints": [
+        "不要所有卡片一样大",
+        "不要默认蓝紫渐变",
+        "不要模板化侧边栏+四张 KPI 卡"
+      ],
+      "aliases": [],
+      "entry_type": "visual_style"
+    },
+    {
+      "id": "image-led-content",
+      "name": "图卡内容型",
+      "plain_language": "让真实图片成为主角，文字叠加且只保留一个强调色。",
+      "when_to_use": "Dashboard 需要有明确审美方向且避免模板化",
+      "parameters": [
+        "大图卡片",
+        "文字叠加",
+        "单一 CTA 色"
+      ],
+      "related": [
+        "design-tokens",
+        "layout-patterns"
+      ],
+      "constraints": [
+        "不要所有卡片一样大",
+        "不要默认蓝紫渐变",
+        "不要模板化侧边栏+四张 KPI 卡"
+      ],
+      "aliases": [],
+      "entry_type": "visual_style"
+    },
+    {
+      "id": "grid-glass-dashboard",
+      "name": "方格纸玻璃卡 Dashboard",
+      "plain_language": "用 44px 方格纸做底，让半透明白玻璃卡透出底层网格，指标按数值形成阶梯。",
+      "when_to_use": "Dashboard 需要有明确审美方向且避免模板化",
+      "parameters": [
+        "44px 网格底",
+        "半透明白玻璃",
+        "指标阶梯排列",
+        "实心/斜纹/渐变填充"
+      ],
+      "related": [
+        "design-tokens",
+        "layout-patterns"
+      ],
+      "constraints": [
+        "不要所有卡片一样大",
+        "不要默认蓝紫渐变",
+        "不要模板化侧边栏+四张 KPI 卡"
+      ],
+      "aliases": [],
+      "entry_type": "visual_style"
+    },
+    {
+      "id": "grouped-sidebar-dashboard",
+      "name": "分组侧边栏 Dashboard",
+      "plain_language": "把导航拆成三组并用大留白分隔，主区用超大细体字、三组数字和横向比例条建立节奏。",
+      "when_to_use": "Dashboard 需要有明确审美方向且避免模板化",
+      "parameters": [
+        "三组导航",
+        "10px 大写灰字组名",
+        "底部头像/用量条",
+        "横向比例条替代饼图"
+      ],
+      "related": [
+        "design-tokens",
+        "layout-patterns"
+      ],
+      "constraints": [
+        "不要所有卡片一样大",
+        "不要默认蓝紫渐变",
+        "不要模板化侧边栏+四张 KPI 卡"
+      ],
+      "aliases": [],
+      "entry_type": "visual_style"
+    },
+    {
+      "id": "single-dark-accent-dashboard",
+      "name": "单深色单强调色 Dashboard",
+      "plain_language": "整页只保留一条深色侧边栏和一个强调色，当前项、主按钮和命中图表共享同一强调色。",
+      "when_to_use": "Dashboard 需要有明确审美方向且避免模板化",
+      "parameters": [
+        "唯一深色侧边栏",
+        "单一强调色",
+        "侧栏底部强调色卡片",
+        "其余区域保持浅色"
+      ],
+      "related": [
+        "design-tokens",
+        "layout-patterns"
+      ],
+      "constraints": [
+        "不要所有卡片一样大",
+        "不要默认蓝紫渐变",
+        "不要模板化侧边栏+四张 KPI 卡"
+      ],
+      "aliases": [],
+      "entry_type": "visual_style"
+    },
+    {
+      "id": "tonal-dark-dashboard",
+      "name": "暗底明度分层 Dashboard",
+      "plain_language": "近黑底上只用明度区分卡片层级，不画描边；主读数放大，日期用圆点阵列表达。",
+      "when_to_use": "Dashboard 需要有明确审美方向且避免模板化",
+      "parameters": [
+        "近黑底",
+        "卡片亮一档",
+        "无描边",
+        "超大主读数",
+        "圆点阵列+斜纹空格"
+      ],
+      "related": [
+        "design-tokens",
+        "layout-patterns"
+      ],
+      "constraints": [
+        "不要所有卡片一样大",
+        "不要默认蓝紫渐变",
+        "不要模板化侧边栏+四张 KPI 卡"
+      ],
+      "aliases": [],
+      "entry_type": "visual_style"
     }
   ],
-  "default_entry_id": "layout-patterns"
+  "default_entry_id": "layout-patterns",
+  "description": "统一收纳 Dashboard 的布局变体与视觉方向，依靠 entry_type 区分选择结构与审美风格。"
 }

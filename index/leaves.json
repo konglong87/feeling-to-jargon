@@ -567,38 +567,6 @@
       "provider": "GPUIX"
     },
     {
-      "leaf_id": "grid-glass-dashboard",
-      "title": "方格纸玻璃卡 Dashboard",
-      "path": "terms/dashboard/grid-glass-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "status": "published",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "entry_count": 1,
-      "do_not_generalize": false
-    },
-    {
-      "leaf_id": "grouped-sidebar-dashboard",
-      "title": "分组侧边栏 Dashboard",
-      "path": "terms/dashboard/grouped-sidebar-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "status": "published",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "entry_count": 1,
-      "do_not_generalize": false
-    },
-    {
       "leaf_id": "gsap-core",
       "title": "GSAP Core",
       "path": "terms/animation-tool-adapter/gsap-core.json",
@@ -718,22 +686,6 @@
       "provider": "GSAP"
     },
     {
-      "leaf_id": "high-contrast",
-      "title": "强对比视觉型",
-      "path": "terms/dashboard/high-contrast.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "status": "published",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "entry_count": 1,
-      "do_not_generalize": false
-    },
-    {
       "leaf_id": "icon-morph",
       "title": "图标变形",
       "path": "terms/interaction/continuous/icon-morph.json",
@@ -761,38 +713,6 @@
       "intent_ids": [
         "design-idempotency",
         "diagnose-duplicate"
-      ],
-      "scope": "general",
-      "entry_count": 1,
-      "do_not_generalize": false
-    },
-    {
-      "leaf_id": "image-led-content",
-      "title": "图卡内容型",
-      "path": "terms/dashboard/image-led-content.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "status": "published",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "entry_count": 1,
-      "do_not_generalize": false
-    },
-    {
-      "leaf_id": "immersive-atmosphere",
-      "title": "氛围沉浸型",
-      "path": "terms/dashboard/immersive-atmosphere.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "status": "published",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
       ],
       "scope": "general",
       "entry_count": 1,
@@ -883,7 +803,7 @@
     },
     {
       "leaf_id": "layout-patterns",
-      "title": "高级布局模式",
+      "title": "Dashboard 布局与视觉模式",
       "path": "terms/dashboard/layout-patterns.json",
       "domain_id": "digital-product-uiux",
       "subdomain_id": "dashboard-design",
@@ -894,7 +814,7 @@
         "audit-dashboard"
       ],
       "scope": "general",
-      "entry_count": 6,
+      "entry_count": 15,
       "do_not_generalize": false
     },
     {
@@ -1040,22 +960,6 @@
       "status": "published",
       "intent_ids": [
         "write-image-prompt"
-      ],
-      "scope": "general",
-      "entry_count": 1,
-      "do_not_generalize": false
-    },
-    {
-      "leaf_id": "minimal-data",
-      "title": "极简数据型",
-      "path": "terms/dashboard/minimal-data.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "status": "published",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
       ],
       "scope": "general",
       "entry_count": 1,
@@ -1373,22 +1277,6 @@
       "do_not_generalize": false
     },
     {
-      "leaf_id": "single-dark-accent-dashboard",
-      "title": "单深色单强调色 Dashboard",
-      "path": "terms/dashboard/single-dark-accent-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "status": "published",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "entry_count": 1,
-      "do_not_generalize": false
-    },
-    {
       "leaf_id": "skeleton-shimmer",
       "title": "Shimmer 骨架落位",
       "path": "terms/interaction/skeleton-shimmer.json",
@@ -1637,22 +1525,6 @@
       "do_not_generalize": false
     },
     {
-      "leaf_id": "tonal-dark-dashboard",
-      "title": "暗底明度分层 Dashboard",
-      "path": "terms/dashboard/tonal-dark-dashboard.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "status": "published",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
-      ],
-      "scope": "general",
-      "entry_count": 1,
-      "do_not_generalize": false
-    },
-    {
       "leaf_id": "tool-parameters",
       "title": "工具参数适配",
       "path": "terms/tool-adapter/tool-parameters.json",
@@ -1712,22 +1584,6 @@
       "intent_ids": [
         "write-video-prompt",
         "audit-video-prompt"
-      ],
-      "scope": "general",
-      "entry_count": 1,
-      "do_not_generalize": false
-    },
-    {
-      "leaf_id": "warm-minimal",
-      "title": "暖调留白型",
-      "path": "terms/dashboard/warm-minimal.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "dashboard-design",
-      "knowledge_type": "pattern",
-      "status": "published",
-      "intent_ids": [
-        "design-dashboard",
-        "audit-dashboard"
       ],
       "scope": "general",
       "entry_count": 1,

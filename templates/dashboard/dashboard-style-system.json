@@ -125,6 +125,7 @@
     "可直接给 AI 的提示词"
   ],
   "field_contract": {
+    "entry_type": "条目角色；layout 表示布局变体，visual_style 表示视觉方向",
     "layout": "布局名称与信息结构；不新增同义叶子",
     "termSkill": "专业术语与结构关系；引用现有分类",
     "uiSkill": "视觉层级、栅格、材质、排版；不负责修改业务状态",
@@ -160,6 +161,13 @@
       "entry_id": "warm-three-column-dashboard",
       "missing": "完整点击逻辑、模式与单位映射；仅在实际实现时确认，不阻塞现有素材整理",
       "scope": "implementation_only"
+    },
+    {
+      "slot": 6,
+      "status": "missing",
+      "missing": "第六个 Dashboard 的三层提示词原文",
+      "policy": "不创建空条目、不生成虚构案例，收到原文后追加到 layout-patterns 叶子",
+      "scope": "source_material"
     }
   ],
   "pattern_refs": [

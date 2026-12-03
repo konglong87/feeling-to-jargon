@@ -71,6 +71,37 @@ def context_from_file(path, records):
 def discover_candidates(query, records, routes, context):
     route_by_id = {item['leaf_id']:item for item in routes}
     frequencies = Counter(normalize(word) for route in routes for word in set(route['keywords']))
+    identity_texts = [
+        normalize(' '.join([
+            record['entry_id'],
+            record['fields']['name'],
+            *record['fields']['aliases'],
+            record['fields']['plain_language'],
+        ]))
+        for record in records
+    ]
+    entry_identity_frequencies = Counter(
+        normalize(word)
+        for route in routes
+        for word in set(route['keywords'])
+        if len(normalize(word)) >= 3
+        for identity in identity_texts
+        if normalize(word) in identity
+    )
+    entry_fragments = {}
+    fragment_frequencies = Counter()
+    for record in records:
+        key = (record['leaf_id'], record['entry_id'])
+        fragments = set()
+        for value in [record['fields']['name'], *record['fields']['aliases']]:
+            for run in re.findall(r'[\u4e00-\u9fff]{3,}', value):
+                fragments.update(
+                    run[start:end]
+                    for start in range(len(run))
+                    for end in range(start + 3, len(run) + 1)
+                )
+        entry_fragments[key] = fragments
+        fragment_frequencies.update((record['leaf_id'], fragment) for fragment in fragments)
     found = {}
     for record in records:
         if not provider_allowed(record, query, context):
@@ -80,7 +111,21 @@ def discover_candidates(query, records, routes, context):
         identities.extend(('aliases', alias) for alias in fields['aliases'])
         identities.extend(('runtime.keywords', word) for word in route_by_id[record['leaf_id']]['keywords']
                           if frequencies[normalize(word)] == 1 and len(normalize(word)) >= 3
-                          and (route_by_id[record['leaf_id']]['entry_count'] == 1 or normalize(word) in normalize(' '.join([record['entry_id'], fields['name'], *fields['aliases'], fields['plain_language']]))))
+                          and (
+                              route_by_id[record['leaf_id']]['entry_count'] == 1
+                              or (
+                                  normalize(word) in normalize(' '.join([
+                                      record['entry_id'], fields['name'], *fields['aliases'], fields['plain_language']
+                                  ]))
+                                  and entry_identity_frequencies[normalize(word)] == 1
+                              )
+                          ))
+        identities.extend(
+            ('entry.identity_fragment', fragment)
+            for fragment in sorted(entry_fragments[(record['leaf_id'], record['entry_id'])])
+            if route_by_id[record['leaf_id']]['entry_count'] > 1
+            and fragment_frequencies[(record['leaf_id'], fragment)] == 1
+        )
         evidence = [hit for field, word in identities
                     if normalize(word) != normalize(record.get('provider') or '')
                     if (hit := literal_evidence(query, word, field))]
