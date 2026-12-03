@@ -187,7 +187,7 @@ class DashboardPatternsTests(unittest.TestCase):
     def test_regeneration_keeps_authored_content_and_is_idempotent(self):
         with tempfile.TemporaryDirectory(prefix="dashboard-regression-") as folder:
             target = Path(folder)
-            for name in ("scripts", "terms", "templates", "index"):
+            for name in ("scripts", "terms", "templates", "index", "knowledge"):
                 shutil.copytree(ROOT / name, target / name, ignore=shutil.ignore_patterns("__pycache__"))
             authored = target / LAYOUT_PATH
             document = json.loads(authored.read_text())

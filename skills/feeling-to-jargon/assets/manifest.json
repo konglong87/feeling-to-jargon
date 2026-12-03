@@ -2,6 +2,6 @@
   "schema_version": "1.0.0",
   "generated_by": "scripts/build-skill.py",
   "source_of_truth": "Repository scripts/index/terms/templates; do not hand-edit generated bundle.",
-  "sha256": "2efa62768418c67d51b7ef07a47648ac56c9bb4df6530f0ee5aa13f482cc97bb",
-  "file_count": 208
+  "sha256": "bd3b2dd99496483faa6cccba3218836a312fb4a206dc02376bb9f21c35fc9a10",
+  "file_count": 211
 }

@@ -2,6 +2,14 @@
   "schema_version": "2.0.0",
   "domains": [
     {
+      "domain_id": "game-creation",
+      "title": "游戏创作",
+      "description": "当前仅收录平台跳跃手感",
+      "package_status": "progressive_only",
+      "subdomain_index": "index/domains/game-creation.json",
+      "loading_hint": "先匹配子域，再读取最小叶子包"
+    },
+    {
       "domain_id": "philosophy-psychology-religion",
       "title": "哲学/心理/宗教",
       "description": "思想、心理与信念相关的解释和表达",

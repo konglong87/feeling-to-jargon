@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "subdomain_id": "game-feel",
+  "domain_id": "game-creation",
+  "intents": [
+    {
+      "id": "describe-game-feel",
+      "action": "匹配",
+      "object": "操作手感",
+      "leaf_refs": [
+        "platform-jump"
+      ]
+    }
+  ]
+}

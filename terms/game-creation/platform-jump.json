@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "leaf_id": "platform-jump",
+  "domain_id": "game-creation",
+  "subdomain_id": "game-feel",
+  "title": "平台跳跃手感",
+  "knowledge_type": "term",
+  "scope": "general",
+  "status": "published",
+  "intent_ids": [
+    "describe-game-feel"
+  ],
+  "generated_from": "knowledge/game-creation/platform-jump.md",
+  "entries": [
+    {
+      "id": "土狼时间",
+      "name": "土狼时间",
+      "examples": [
+        "刚跑出平台边缘，明明按了跳跃却没跳起来。",
+        "走出平台后还能跳一下。"
+      ],
+      "plain_language": "角色刚走出平台时，短暂保留原本在地面上才有的起跳机会。已经主动起跳不应再获得一次跳跃。",
+      "when_to_use": "玩家在边缘稍晚按跳，希望仍能起跳；容许多久需要按游戏节奏试玩决定。"
+    },
+    {
+      "id": "跳跃输入缓冲",
+      "name": "跳跃输入缓冲",
+      "examples": [
+        "快落地时提前按了跳，落地后还得再按一次。",
+        "提前按跳也能落地起跳。"
+      ],
+      "plain_language": "暂存稍早按下的跳跃输入。角色恢复起跳资格时，若输入尚未过期，就执行一次并清掉记录。",
+      "when_to_use": "玩家在落地前稍早按跳，希望落地即跳；过期的输入不应触发跳跃。"
+    }
+  ]
+}

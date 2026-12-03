@@ -1462,6 +1462,24 @@
       "do_not_generalize": false
     },
     {
+      "leaf_id": "platform-jump",
+      "title": "平台跳跃手感",
+      "keywords": [
+        "平台跳跃手感",
+        "platform-jump"
+      ],
+      "path": "terms/game-creation/platform-jump.json",
+      "domain_id": "game-creation",
+      "subdomain_id": "game-feel",
+      "knowledge_type": "term",
+      "entry_count": 2,
+      "intent_ids": [
+        "describe-game-feel"
+      ],
+      "scope": "general",
+      "do_not_generalize": false
+    },
+    {
       "leaf_id": "press-and-hold-confirm",
       "title": "按住蓄力确认",
       "keywords": [

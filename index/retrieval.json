@@ -3949,6 +3949,126 @@
       ]
     },
     {
+      "leaf_id": "platform-jump",
+      "entry_id": "土狼时间",
+      "path": "terms/game-creation/platform-jump.json",
+      "domain_id": "game-creation",
+      "subdomain_id": "game-feel",
+      "intent_ids": [
+        "describe-game-feel"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "土狼时间",
+        "aliases": [],
+        "plain_language": "角色刚走出平台时，短暂保留原本在地面上才有的起跳机会。已经主动起跳不应再获得一次跳跃。",
+        "when_to_use": "玩家在边缘稍晚按跳，希望仍能起跳；容许多久需要按游戏节奏试玩决定。"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "examples",
+          "text": "刚跑出平台边缘，明明按了跳跃却没跳起来"
+        },
+        {
+          "field": "examples",
+          "text": "走出平台后还能跳一下"
+        },
+        {
+          "field": "plain_language",
+          "text": "角色刚走出平台时"
+        },
+        {
+          "field": "plain_language",
+          "text": "短暂保留原本在地面上才有的起跳机会"
+        },
+        {
+          "field": "plain_language",
+          "text": "已经主动起跳不应再获得一次跳跃"
+        },
+        {
+          "field": "when_to_use",
+          "text": "玩家在边缘稍晚按跳"
+        },
+        {
+          "field": "when_to_use",
+          "text": "希望仍能起跳"
+        },
+        {
+          "field": "when_to_use",
+          "text": "容许多久需要按游戏节奏试玩决定"
+        }
+      ]
+    },
+    {
+      "leaf_id": "platform-jump",
+      "entry_id": "跳跃输入缓冲",
+      "path": "terms/game-creation/platform-jump.json",
+      "domain_id": "game-creation",
+      "subdomain_id": "game-feel",
+      "intent_ids": [
+        "describe-game-feel"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "跳跃输入缓冲",
+        "aliases": [],
+        "plain_language": "暂存稍早按下的跳跃输入。角色恢复起跳资格时，若输入尚未过期，就执行一次并清掉记录。",
+        "when_to_use": "玩家在落地前稍早按跳，希望落地即跳；过期的输入不应触发跳跃。"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "examples",
+          "text": "快落地时提前按了跳，落地后还得再按一次"
+        },
+        {
+          "field": "examples",
+          "text": "提前按跳也能落地起跳"
+        },
+        {
+          "field": "plain_language",
+          "text": "暂存稍早按下的跳跃输入"
+        },
+        {
+          "field": "plain_language",
+          "text": "角色恢复起跳资格时"
+        },
+        {
+          "field": "plain_language",
+          "text": "若输入尚未过期"
+        },
+        {
+          "field": "plain_language",
+          "text": "就执行一次并清掉记录"
+        },
+        {
+          "field": "when_to_use",
+          "text": "玩家在落地前稍早按跳"
+        },
+        {
+          "field": "when_to_use",
+          "text": "希望落地即跳"
+        },
+        {
+          "field": "when_to_use",
+          "text": "过期的输入不应触发跳跃"
+        }
+      ]
+    },
+    {
       "leaf_id": "press-and-hold-confirm",
       "entry_id": "press-and-hold-confirm",
       "path": "terms/interaction/advanced/press-and-hold-confirm.json",

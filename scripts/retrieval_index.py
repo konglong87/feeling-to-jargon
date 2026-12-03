@@ -37,6 +37,7 @@ def build_index(leaf_defs, root):
                 'contract_ref': entry.get('contract_ref'),
                 'composition': entry.get('composition', {}),
                 'required_fields': list(COMPOSITION_FIELDS) if leaf['subdomain_id'] == 'visual-effects' else [],
+                'search_phrases': [{'field':'examples', 'text':text.rstrip('。.!！?？')} for text in entry.get('examples', [])],
             })
     # Only unique source phrases are strong routing evidence; boilerplate is not.
     phrases = {}
@@ -47,8 +48,8 @@ def build_index(leaf_defs, root):
                         if len(phrase.strip()) >= 3]
     frequency = Counter(phrase.casefold() for values in phrases.values() for phrase in {p for _,p in values})
     for record in records:
-        record['search_phrases'] = [{'field':field,'text':phrase} for field,phrase in phrases[(record['leaf_id'],record['entry_id'])]
-                                    if frequency[phrase.casefold()] == 1]
+        record['search_phrases'].extend({'field':field,'text':phrase} for field,phrase in phrases[(record['leaf_id'],record['entry_id'])]
+                                       if frequency[phrase.casefold()] == 1)
     return {'schema_version':'1.0.0', 'generated_by':'scripts/bootstrap-progressive-content.py',
             'source_of_truth':'Authored leaf entries; generated search projection, not a second knowledge store.',
             'entries':records, 'scenarios':json.loads((root / SCENARIO_SOURCE).read_text())['scenarios']}

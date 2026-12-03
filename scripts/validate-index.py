@@ -26,7 +26,8 @@ root_ids = [item["domain_id"] for item in root]
 package_ids = [item["domain_id"] for item in packages]
 assert len(root_ids) == len(set(root_ids)), "duplicate root domain_id"
 assert len([item["package_id"] for item in packages]) == len(set(item["package_id"] for item in packages)), "duplicate package_id"
-assert set(root_ids) == set(package_ids), f"domain mismatch: roots={set(root_ids)-set(package_ids)}, packages={set(package_ids)-set(root_ids)}"
+legacy_ids = {item['domain_id'] for item in root if item['package_status'] != 'progressive_only'}
+assert legacy_ids == set(package_ids), f"legacy domain mismatch: {legacy_ids ^ set(package_ids)}"
 policy = root_doc["loading_policy"]
 for key in ("max_content_chars", "max_subdomains", "max_intents", "max_leaf_packages", "max_entries_per_leaf", "route_score_margin", "high_confidence_score", "high_confidence_margin", "min_route_score"):
     assert isinstance(policy[key], int) and policy[key] > 0, f"invalid loading limit: {key}"

@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "domain_id": "game-creation",
+  "subdomains": [
+    {
+      "subdomain_id": "game-feel",
+      "title": "操作手感",
+      "description": "平台跳跃的输入与响应",
+      "intent_index": "index/intents/game-creation/game-feel.json",
+      "leaf_count": 1,
+      "status": "published"
+    }
+  ]
+}

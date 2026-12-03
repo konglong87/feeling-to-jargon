@@ -150,6 +150,7 @@ for leaf in json.loads((ROOT / "index/leaves.json").read_text(encoding="utf-8"))
     matched_leaf_ids = {item["leaf_id"] for item in result["matches"]}
     assert leaf["leaf_id"] in matched_leaf_ids, f"title route missing: {leaf['leaf_id']}"
 subprocess.run([sys.executable, str(ROOT / "scripts/test-dashboard-patterns.py")], check=True)
+subprocess.run([sys.executable, '-B', str(ROOT / 'scripts/test-markdown-topic.py')], check=True)
 subprocess.run([sys.executable, '-B', str(ROOT/'scripts/test-user-outcomes.py')], check=True)
 subprocess.run([sys.executable, '-B', str(ROOT/'scripts/test-review.py')], check=True)
 subprocess.run([sys.executable, '-B', str(ROOT/'scripts/test-feeling-preview.py')], check=True)

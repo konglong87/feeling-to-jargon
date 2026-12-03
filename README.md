@@ -5,8 +5,8 @@
 ### 你说感觉，Feeling to Jargon 帮你补全专业术语。
 
 <p>
-  <img src="https://img.shields.io/badge/19%20domains-indexed-20a464" alt="19 domains indexed">
-  <img src="https://img.shields.io/badge/96%20leaf%20packages-progressive-6d5dfc" alt="96 progressive leaf packages">
+  <img src="https://img.shields.io/badge/20%20domains-indexed-20a464" alt="20 domains indexed">
+  <img src="https://img.shields.io/badge/97%20leaf%20packages-progressive-6d5dfc" alt="97 progressive leaf packages">
   <img src="https://img.shields.io/badge/npx-first-f59e0b" alt="npx first">
   <img src="https://img.shields.io/badge/LLM-on--demand-111827" alt="LLM on demand">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111827" alt="MIT License"></a>
@@ -100,7 +100,7 @@ CLI 使用有限词法与组合证据，不是向量或 LLM 语义检索。分�
 
 默认最多 3 个子域、每子域 3 个意图、8 个叶子、每叶子 30 条，另有 **24,000 字符的知识正文预算**。该预算按 `matches + dependencies` 的紧凑 JSON 计数，不是 token 或整个响应上限。解释、交付和 trace 是额外开销，评测同时统计完整输出字符数。必需组合放不下时返回 `needs_staging`，不截掉性能、降级或减少动态约束。CLI 数量/字符选项只能收紧默认预算。
 
-规模保持 **19 个领域、96 个叶子**，新增的是生成的条目检索投影和 **4 个场景流程**。Dashboard 的布局与视觉方向共用一个模式叶子，通过条目类型区分，不再为同一家族重复建立叶子。
+当前有 **20 个领域、97 个叶子、4 个场景流程**。游戏创作试点只增加一个「平台跳跃手感」知识包，包内可容纳多条术语。
 
 ## 场景快路径与交付
 
@@ -223,6 +223,25 @@ python3 scripts/query-index.py "工业分区布局" --max-entries 1
 python3 scripts/query-index.py "玻璃点阵月份指标联动"
 ```
 
+## 不懂 JSON，怎么补充知识？
+
+从[平台跳跃手感](knowledge/game-creation/platform-jump.md)开始：同一个术语有了新的玩家说法，就在原条目多写一行「玩家会怎么说」；确实是不同术语，才在文末复制下面这段。每项占一行，不用填写编号、路径或索引。
+
+```markdown
+## 术语名称
+玩家会怎么说：写一句玩家真正会说的话。
+是什么意思：用自己的话解释这个术语。
+适用场景：说明什么时候适用，以及容易和什么混淆。
+```
+
+贡献者只编辑这一篇 Markdown，维护者在仓库根目录运行 `python3 scripts/build-skill.py --refresh` 即可生成索引和安装包。缺字段、重复标题或相同白话示例会报告文件和行号。标题决定条目标识，修订解释不用改标题。查询示例：
+
+```sh
+python3 skills/feeling-to-jargon/scripts/query.py '快落地时提前按了跳，落地后还得再按一次。' --format agent
+```
+
+本轮只接入这一篇主题文档，不会把任意 Markdown 自动收录。「游戏创作」也不等于「平台跳跃」：未命中时先确认具体需求，有授权时宿主才可联网补充。CLI 始终离线。
+
 ## 添加新领域骨架 SOP
 
 1. 在 `index/root.json` 增加根领域和 `subdomain_index`。
@@ -244,7 +263,7 @@ python3 scripts/query-index.py "一个真实用户请求"
 
 7. 只提交公开、可复用、无密钥、无本机路径和无用户隐私的内容。
 
-叶子 JSON 是可编辑的事实来源。运行 `scripts/bootstrap-progressive-content.py` 时，已有叶子会被读取并保留；只有缺失叶子会从内置骨架生成。确实需要用脚本内置内容覆盖已有叶子时，才显式使用：
+传统叶子的 JSON 仍是可编辑的事实来源；标有 `generated_from` 的试点叶子请修改其 Markdown 源文件。运行 `scripts/bootstrap-progressive-content.py` 会重建试点叶子，保留已有传统叶子。确实需要用脚本内置内容覆盖已有传统叶子时，才显式使用：
 
 ```bash
 python3 scripts/bootstrap-progressive-content.py --force

@@ -7,6 +7,7 @@ import unicodedata
 from pathlib import Path
 from routing_policy import MAX_CONTENT_CHARS, RETRIEVAL_INDEX
 from retrieval_index import build_index
+from markdown_topic import compile_topic
 
 ROOT = Path(__file__).resolve().parents[1]
 DASHBOARD_LAYOUT_LEAF_ID = "layout-patterns"
@@ -22,6 +23,11 @@ PARSER.add_argument(
     help="regenerate existing leaf JSON from the embedded bootstrap catalog",
 )
 ARGS = PARSER.parse_args()
+
+try:
+    compile_topic(ROOT)
+except (ValueError, OSError) as error:
+    PARSER.exit(1, f'{error}\n')
 
 def dump(path: str, data: dict) -> None:
     target = ROOT / path
@@ -88,6 +94,7 @@ root["loading_policy"] = {
     "search_fallback": "ask-before-network",
 }
 domain_specs = {
+    'game-creation': [('game-feel', '操作手感', '平台跳跃的输入与响应')],
     "digital-product-uiux": [
         ("visual-layout", "视觉布局", "卡片、留白、非对称和出血布局"),
         ("design-tokens", "设计令牌", "颜色、字体、圆角、阴影和间距"),

@@ -4,7 +4,10 @@ import argparse
 import hashlib
 import io
 import json
+import subprocess
+import sys
 import zipfile
+from markdown_topic import compile_topic
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -36,8 +39,16 @@ def artifacts():
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--check',action='store_true')
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument('--check',action='store_true')
+    mode.add_argument('--refresh',action='store_true',help='compile authored Markdown, refresh indexes and rebuild the installed skill')
     args=parser.parse_args()
+    if args.refresh:
+        subprocess.run([sys.executable,'-B',str(ROOT/'scripts/bootstrap-progressive-content.py')],check=True)
+    try:
+        compile_topic(ROOT,check=True)
+    except (ValueError,OSError) as error:
+        parser.exit(1,f'{error}\n')
     for name,content in artifacts().items():
         path=SKILL/name
         if args.check:
