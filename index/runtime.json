@@ -52,6 +52,37 @@
       "do_not_generalize": false
     },
     {
+      "leaf_id": "ai-motion-prompt-kit",
+      "title": "AI 动效提示词组合模板",
+      "keywords": [
+        "AI 动效提示词",
+        "Coding AI 动效",
+        "底部导航提示词",
+        "bottom navigation",
+        "胶囊导航",
+        "卡群翻飞",
+        "卡片扇面序列",
+        "3D 环形轮播",
+        "实时波形",
+        "示波流线",
+        "动效序列",
+        "AI 动效提示词组合模板",
+        "ai-motion-prompt-kit"
+      ],
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "knowledge_type": "template",
+      "entry_count": 2,
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "do_not_generalize": false
+    },
+    {
       "leaf_id": "availability-patterns",
       "title": "高可用模式",
       "keywords": [

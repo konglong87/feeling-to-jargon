@@ -43,6 +43,129 @@
       ]
     },
     {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "bottom-navigation-prompt-kit",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "底部导航提示词组",
+        "aliases": [
+          "bottom navigation prompts",
+          "底部导航栏",
+          "胶囊导航",
+          "导航栏动效"
+        ],
+        "plain_language": "以可直接粘贴给 Coding AI 的英文提示词描述五种底部导航方向：极简深色、悬浮胶囊、分组胶囊、动态伸缩和沉浸玻璃。",
+        "when_to_use": "需要让 Coding AI 生成底部导航原型，或比较多个视觉方向"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "以可直接粘贴给 Coding AI 的英文提示词描述五种底部导航方向：极简深色"
+        },
+        {
+          "field": "plain_language",
+          "text": "悬浮胶囊"
+        },
+        {
+          "field": "plain_language",
+          "text": "分组胶囊"
+        },
+        {
+          "field": "plain_language",
+          "text": "动态伸缩和沉浸玻璃"
+        },
+        {
+          "field": "when_to_use",
+          "text": "需要让 Coding AI 生成底部导航原型"
+        },
+        {
+          "field": "when_to_use",
+          "text": "或比较多个视觉方向"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-sequence-prompt-kit",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "动效序列提示词组",
+        "aliases": [
+          "AI motion prompt",
+          "卡群翻飞",
+          "3D 环形轮播",
+          "实时波形",
+          "示波流线"
+        ],
+        "plain_language": "把卡片群翻飞、叠卡扇出、3D 环形轮播和实时波形拆成主体阵型、运动轨迹与节奏、视觉反馈、状态收尾四部分描述。",
+        "when_to_use": "需要把一段动效灵感转成可实现、可验收的 AI 编码提示词"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "把卡片群翻飞"
+        },
+        {
+          "field": "plain_language",
+          "text": "叠卡扇出"
+        },
+        {
+          "field": "plain_language",
+          "text": "3D 环形轮播和实时波形拆成主体阵型"
+        },
+        {
+          "field": "plain_language",
+          "text": "运动轨迹与节奏"
+        },
+        {
+          "field": "plain_language",
+          "text": "视觉反馈"
+        },
+        {
+          "field": "plain_language",
+          "text": "状态收尾四部分描述"
+        },
+        {
+          "field": "when_to_use",
+          "text": "需要把一段动效灵感转成可实现"
+        },
+        {
+          "field": "when_to_use",
+          "text": "可验收的 AI 编码提示词"
+        }
+      ]
+    },
+    {
       "leaf_id": "availability-patterns",
       "entry_id": "availability-patterns",
       "path": "terms/software-engineering/availability-patterns.json",

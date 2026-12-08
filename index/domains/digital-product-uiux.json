@@ -23,7 +23,7 @@
       "title": "交互动效",
       "description": "时间、速度、连续性和反馈",
       "intent_index": "index/intents/digital-product-uiux/interaction-motion.json",
-      "leaf_count": 14,
+      "leaf_count": 15,
       "status": "published"
     },
     {

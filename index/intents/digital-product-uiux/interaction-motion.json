@@ -8,6 +8,7 @@
       "action": "设计",
       "object": "交互动效",
       "leaf_refs": [
+        "ai-motion-prompt-kit",
         "burst-feedback",
         "card-flip",
         "count-animation",
@@ -27,6 +28,7 @@
       "action": "实现",
       "object": "动画反馈",
       "leaf_refs": [
+        "ai-motion-prompt-kit",
         "burst-feedback",
         "card-flip",
         "count-animation",
@@ -47,6 +49,7 @@
       "action": "评审",
       "object": "动效质量",
       "leaf_refs": [
+        "ai-motion-prompt-kit",
         "reverse-animation",
         "undo-window"
       ]
