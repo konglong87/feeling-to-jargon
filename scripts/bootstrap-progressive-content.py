@@ -600,32 +600,6 @@ for leaf_id, (name, plain, params) in components.items():
     add_leaf(f"terms/component-design/{leaf_id}.json", leaf_id, "digital-product-uiux", "component-design", name, "template", [entry(leaf_id, name, plain, "需要给 AI 编程或设计工具描述可复用组件", params, ["follow", "interruption"])], ["generate-component", "spec-component"])
 
 
-# Consolidated prompt kit: preserve the supplied English examples while linking
-# each visual motif to reusable interaction contracts already defined above.
-add_leaf("terms/interaction/ai-motion-prompt-kit.json", "ai-motion-prompt-kit", "digital-product-uiux", "interaction-motion", "AI 动效提示词组合模板", "template", [
-    entry("bottom-navigation-prompt-kit", "底部导航提示词组", "以可直接粘贴给 Coding AI 的英文提示词描述五种底部导航方向：极简深色、悬浮胶囊、分组胶囊、动态伸缩和沉浸玻璃。", "需要让 Coding AI 生成底部导航原型，或比较多个视觉方向", [
-        "每次只选一种方向，明确平台、导航项数量、图标/标签和选中状态",
-        "把徽标状态与页面切换解耦；FAB 面板、标签指示条和玻璃材质分别复用既有交互契约",
-        "注明安全区、键盘/读屏路径、prefers-reduced-motion 与不支持 backdrop-filter 时的降级"
-    ], ["tab-indicator-spring", "fab-panel-morph", "fluid-capsule-morph", "liquid-glass-bar", "motion-accessibility"], ["导航选中状态是单一数据源，不能由动画视觉反推", "避免五种风格混写成一个组件导致视觉和状态过载"], ["bottom navigation prompts", "底部导航栏", "胶囊导航", "导航栏动效"], prompt_variants=[
-        {"id": "minimalist-dark", "name": "极简深色", "prompt": "Build a bottom navigation bar with a pure-black rounded background and five equal-width items. Place an icon above each label; use white for the selected item and gray for inactive items. Show a red numeric badge on Favorites, with badge state owned independently of page selection so it persists across navigation."},
-        {"id": "floating-capsule", "name": "悬浮胶囊", "prompt": "Design a floating light-colored pill navigation with five slots and an enlarged black circular center FAB. Tapping the FAB morphs into a bottom sheet with a translucent white surface and 26px backdrop blur. On submit, close the sheet and animate the submitted text into the home feed. Respect the safe area and provide an opaque fallback when backdrop-filter is unavailable."},
-        {"id": "grouped-capsule", "name": "分组胶囊", "prompt": "Create a dark translucent bottom navigation split into a left group for primary destinations and a right group for account tools, leaving a clear center gap for a dedicated action button. Give each group an independent, smoothly moving selection indicator. Keep touch targets distinct and preserve a single accessible selected state."},
-        {"id": "adaptive-expanding", "name": "动态伸缩", "prompt": "Build a bottom navigation where the selected item expands into a labeled pill and inactive items remain compact icon buttons. Use a restrained spring transition and subtle active glow; prevent layout shift from moving neighboring targets unpredictably. Support keyboard navigation and reduced-motion preferences."},
-        {"id": "immersive-glass", "name": "沉浸玻璃", "prompt": "Implement a full-width bottom navigation with a blurred glass surface, SVG icons, and a restrained touch-lift response. Animate a fluid underline to the active tab without obscuring labels. Limit blur to the bar, maintain text contrast, and provide reduced-motion and unsupported-filter fallbacks."}
-    ]),
-    entry("motion-sequence-prompt-kit", "动效序列提示词组", "把卡片群翻飞、叠卡扇出、3D 环形轮播和实时波形拆成主体阵型、运动轨迹与节奏、视觉反馈、状态收尾四部分描述。", "需要把一段动效灵感转成可实现、可验收的 AI 编码提示词", [
-        "按主体/阵型 → 轨迹/速度/缓动 → 视觉反馈 → 收尾/布局 → 中断与减少动态的顺序描述",
-        "明确状态机、空间锚点、触发阈值和数据来源；时间、速度、方向必须可观察",
-        "卡片堆叠复用 stack-card-expand，轮播复用 perspective-carousel，不重复发明相同交互模型"
-    ], ["stack-card-expand", "perspective-carousel", "follow", "velocity-inheritance", "interruption", "motion-accessibility"], ["实时波形必须由真实或明确声明为模拟的数据驱动", "烟雾、发光等装饰不得降低文字可读性", "每种序列都要定义完成、取消和反向回退"], ["AI motion prompt", "卡群翻飞", "九卡扇面序列", "3D 环形轮播", "实时波形", "示波流线"], prompt_formula=["主体与阵型", "运动轨迹、方向与速度变化", "视觉反馈和层级", "收尾状态与排版约束", "中断、回退、可访问性与验收"], sequence_examples=[
-        {"id": "card-flip-swarm", "name": "卡群翻飞", "sequence": ["三张卡片以侧棱朝向排成队列", "缓慢绕 Y 轴旋转", "加速吸入中心并合成一束", "冲击时扩散轻量烟雾", "卡片落定后标题弹入并稳定"]},
-        {"id": "stack-and-fan-out", "name": "九卡扇面序列", "sequence": ["九张卡片从下方按递增速度叠起", "整体沿共同锚点展开成扇面", "中心卡片抽出并描亮", "完成后保持可交互布局", "关闭时沿原路径反向叠回"]},
-        {"id": "three-dimensional-carousel", "name": "3D 环形轮播", "sequence": ["八张卡片排布在 3D 圆环", "圆环持续旋转并逐步减速", "每次停靠时点亮前排卡片", "卡片内容抵消父级旋转并保持正立", "键盘切换和减少动态模式提供等价路径"]},
-        {"id": "real-time-wave", "name": "实时示波流线", "sequence": ["数据曲线从右侧连续写入并从左侧流出", "超过明确阈值的尖峰变色并标注事件", "触发减速后平滑暂停", "保留坐标、单位、时间范围和事件说明", "数据不足时显示空态而非伪造实时读数"]}
-    ])
-], ["design-interaction", "implement-animation", "audit-motion"])
-
 # Fill the adjacent UI/UX subdomains so routing can become finer without loading a
 # monolithic UI package.
 add_leaf("terms/visual-layout/composition-patterns.json", "composition-patterns", "digital-product-uiux", "visual-layout", "高级布局六式", "pattern", [
@@ -746,6 +720,8 @@ for leaf_id, spec in sorted(leaf_defs.items()):
         "knowledge_type": spec["knowledge_type"], "status": spec["status"], "intent_ids": spec["intent_ids"], "scope": spec["scope"],
         "entry_count": len(spec["entries"]), "do_not_generalize": spec.get("do_not_generalize", False)
     }
+    if spec.get("keywords"):
+        leaf_ref["keywords"] = spec["keywords"]
     if spec.get("provider"):
         leaf_ref["provider"] = spec["provider"]
     leaf_refs.append(leaf_ref)
@@ -909,6 +885,7 @@ routes = []
 for ref in leaf_refs:
     route_keywords = [
         *keywords.get(ref["leaf_id"], []),
+        *ref.get("keywords", []),
         ref["title"],
         ref["leaf_id"],
     ]

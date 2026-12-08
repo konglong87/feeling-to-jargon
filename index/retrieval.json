@@ -44,7 +44,7 @@
     },
     {
       "leaf_id": "ai-motion-prompt-kit",
-      "entry_id": "bottom-navigation-prompt-kit",
+      "entry_id": "motion-prompt-framework",
       "path": "terms/interaction/ai-motion-prompt-kit.json",
       "domain_id": "digital-product-uiux",
       "subdomain_id": "interaction-motion",
@@ -56,15 +56,14 @@
       "scope": "general",
       "provider": null,
       "fields": {
-        "name": "底部导航提示词组",
+        "name": "动效提示词结构",
         "aliases": [
-          "bottom navigation prompts",
-          "底部导航栏",
-          "胶囊导航",
-          "导航栏动效"
+          "AI 动效提示词结构",
+          "怎么写动效提示词",
+          "motion prompt framework"
         ],
-        "plain_language": "以可直接粘贴给 Coding AI 的英文提示词描述五种底部导航方向：极简深色、悬浮胶囊、分组胶囊、动态伸缩和沉浸玻璃。",
-        "when_to_use": "需要让 Coding AI 生成底部导航原型，或比较多个视觉方向"
+        "plain_language": "把交互动效需求转换为 Coding AI 可实现的提示词，依次描述主体与阵型、运动轨迹和速度、视觉反馈、收尾布局以及中断与可访问性。",
+        "when_to_use": "用户需要组织动效提示词，但还未指定某一种具体导航或动效风格"
       },
       "retrieval": {},
       "source_question": [],
@@ -75,77 +74,15 @@
       "search_phrases": [
         {
           "field": "plain_language",
-          "text": "以可直接粘贴给 Coding AI 的英文提示词描述五种底部导航方向：极简深色"
+          "text": "把交互动效需求转换为 Coding AI 可实现的提示词"
         },
         {
           "field": "plain_language",
-          "text": "悬浮胶囊"
+          "text": "依次描述主体与阵型"
         },
         {
           "field": "plain_language",
-          "text": "分组胶囊"
-        },
-        {
-          "field": "plain_language",
-          "text": "动态伸缩和沉浸玻璃"
-        },
-        {
-          "field": "when_to_use",
-          "text": "需要让 Coding AI 生成底部导航原型"
-        },
-        {
-          "field": "when_to_use",
-          "text": "或比较多个视觉方向"
-        }
-      ]
-    },
-    {
-      "leaf_id": "ai-motion-prompt-kit",
-      "entry_id": "motion-sequence-prompt-kit",
-      "path": "terms/interaction/ai-motion-prompt-kit.json",
-      "domain_id": "digital-product-uiux",
-      "subdomain_id": "interaction-motion",
-      "intent_ids": [
-        "design-interaction",
-        "implement-animation",
-        "audit-motion"
-      ],
-      "scope": "general",
-      "provider": null,
-      "fields": {
-        "name": "动效序列提示词组",
-        "aliases": [
-          "AI motion prompt",
-          "卡群翻飞",
-          "3D 环形轮播",
-          "实时波形",
-          "示波流线"
-        ],
-        "plain_language": "把卡片群翻飞、叠卡扇出、3D 环形轮播和实时波形拆成主体阵型、运动轨迹与节奏、视觉反馈、状态收尾四部分描述。",
-        "when_to_use": "需要把一段动效灵感转成可实现、可验收的 AI 编码提示词"
-      },
-      "retrieval": {},
-      "source_question": [],
-      "reusable_fields": [],
-      "contract_ref": null,
-      "composition": {},
-      "required_fields": [],
-      "search_phrases": [
-        {
-          "field": "plain_language",
-          "text": "把卡片群翻飞"
-        },
-        {
-          "field": "plain_language",
-          "text": "叠卡扇出"
-        },
-        {
-          "field": "plain_language",
-          "text": "3D 环形轮播和实时波形拆成主体阵型"
-        },
-        {
-          "field": "plain_language",
-          "text": "运动轨迹与节奏"
+          "text": "运动轨迹和速度"
         },
         {
           "field": "plain_language",
@@ -153,15 +90,552 @@
         },
         {
           "field": "plain_language",
-          "text": "状态收尾四部分描述"
+          "text": "收尾布局以及中断与可访问性"
         },
         {
           "field": "when_to_use",
-          "text": "需要把一段动效灵感转成可实现"
+          "text": "用户需要组织动效提示词"
         },
         {
           "field": "when_to_use",
-          "text": "可验收的 AI 编码提示词"
+          "text": "但还未指定某一种具体导航或动效风格"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "nav-minimalist-dark",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "极简深色导航提示词",
+        "aliases": [
+          "极简深色导航",
+          "极简深色底部导航",
+          "minimalist dark navigation"
+        ],
+        "plain_language": "纯黑圆角底栏包含五个等宽导航项，图标位于文字上方；选中为白色，未选中为灰色，收藏项带红色数字徽标。",
+        "when_to_use": "极简黑色底部导航提示词;黑底五栏导航;minimalist dark bottom navigation prompt"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "纯黑圆角底栏包含五个等宽导航项"
+        },
+        {
+          "field": "plain_language",
+          "text": "图标位于文字上方"
+        },
+        {
+          "field": "plain_language",
+          "text": "选中为白色"
+        },
+        {
+          "field": "plain_language",
+          "text": "未选中为灰色"
+        },
+        {
+          "field": "plain_language",
+          "text": "收藏项带红色数字徽标"
+        },
+        {
+          "field": "when_to_use",
+          "text": "极简黑色底部导航提示词"
+        },
+        {
+          "field": "when_to_use",
+          "text": "黑底五栏导航"
+        },
+        {
+          "field": "when_to_use",
+          "text": "minimalist dark bottom navigation prompt"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "nav-floating-capsule",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "悬浮胶囊导航提示词",
+        "aliases": [
+          "悬浮胶囊导航",
+          "带中央加号胶囊底栏",
+          "floating capsule navigation"
+        ],
+        "plain_language": "浅色悬浮胶囊包含五个槽位和中央放大的黑色圆形 FAB；点击后扩展为底部输入面板，提交后收起并把文字动效加入首页。",
+        "when_to_use": "悬浮胶囊导航提示词;中央加号底栏;floating capsule navigation prompt"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "浅色悬浮胶囊包含五个槽位和中央放大的黑色圆形 FAB"
+        },
+        {
+          "field": "plain_language",
+          "text": "点击后扩展为底部输入面板"
+        },
+        {
+          "field": "plain_language",
+          "text": "提交后收起并把文字动效加入首页"
+        },
+        {
+          "field": "when_to_use",
+          "text": "悬浮胶囊导航提示词"
+        },
+        {
+          "field": "when_to_use",
+          "text": "中央加号底栏"
+        },
+        {
+          "field": "when_to_use",
+          "text": "floating capsule navigation prompt"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "nav-grouped-capsule",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "分组胶囊导航提示词",
+        "aliases": [
+          "分组胶囊导航",
+          "分组式底部导航",
+          "grouped capsule navigation"
+        ],
+        "plain_language": "深色半透明导航分为左侧主导航组和右侧用户工具组，中间留出操作按钮间隙；两组各自维护平滑移动的选中指示。",
+        "when_to_use": "分组式胶囊导航提示词;左右分组底栏;grouped capsule navigation prompt"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "深色半透明导航分为左侧主导航组和右侧用户工具组"
+        },
+        {
+          "field": "plain_language",
+          "text": "中间留出操作按钮间隙"
+        },
+        {
+          "field": "plain_language",
+          "text": "两组各自维护平滑移动的选中指示"
+        },
+        {
+          "field": "when_to_use",
+          "text": "分组式胶囊导航提示词"
+        },
+        {
+          "field": "when_to_use",
+          "text": "左右分组底栏"
+        },
+        {
+          "field": "when_to_use",
+          "text": "grouped capsule navigation prompt"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "nav-adaptive-expanding",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "动态伸缩导航提示词",
+        "aliases": [
+          "动态伸缩导航",
+          "选中项展开导航",
+          "adaptive expanding navigation"
+        ],
+        "plain_language": "选中项横向扩展为带标签的胶囊，未选中项收缩为圆形图标；使用克制的弹簧动效和轻微光晕，不让邻近点击区跳动。",
+        "when_to_use": "选中项展开底部导航提示词;自适应伸缩导航;adaptive expanding navigation prompt"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "选中项横向扩展为带标签的胶囊"
+        },
+        {
+          "field": "plain_language",
+          "text": "未选中项收缩为圆形图标"
+        },
+        {
+          "field": "plain_language",
+          "text": "使用克制的弹簧动效和轻微光晕"
+        },
+        {
+          "field": "plain_language",
+          "text": "不让邻近点击区跳动"
+        },
+        {
+          "field": "when_to_use",
+          "text": "选中项展开底部导航提示词"
+        },
+        {
+          "field": "when_to_use",
+          "text": "自适应伸缩导航"
+        },
+        {
+          "field": "when_to_use",
+          "text": "adaptive expanding navigation prompt"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "nav-immersive-glass",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "沉浸玻璃导航提示词",
+        "aliases": [
+          "沉浸玻璃导航",
+          "沉浸式玻璃导航提示词",
+          "immersive glass navigation"
+        ],
+        "plain_language": "全宽玻璃拟态底栏包含 SVG 图标、轻微触摸抬升和随当前标签平滑滑动的流体下划线，同时保持文字对比度。",
+        "when_to_use": "沉浸式玻璃底部导航提示词;毛玻璃导航动效;immersive glass navigation prompt"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "全宽玻璃拟态底栏包含 SVG 图标"
+        },
+        {
+          "field": "plain_language",
+          "text": "轻微触摸抬升和随当前标签平滑滑动的流体下划线"
+        },
+        {
+          "field": "plain_language",
+          "text": "同时保持文字对比度"
+        },
+        {
+          "field": "when_to_use",
+          "text": "沉浸式玻璃底部导航提示词"
+        },
+        {
+          "field": "when_to_use",
+          "text": "毛玻璃导航动效"
+        },
+        {
+          "field": "when_to_use",
+          "text": "immersive glass navigation prompt"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-card-flip-swarm",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "卡群翻飞提示词",
+        "aliases": [
+          "卡群翻飞",
+          "卡片群翻飞",
+          "卡片吸入中心",
+          "card flip swarm"
+        ],
+        "plain_language": "三张卡片以侧棱朝向列队，先缓慢绕 Y 轴旋转，再加速吸入中心；碰撞时扩散轻量烟雾，最后标题弹入并稳定。",
+        "when_to_use": "卡片群翻飞动效提示词;卡片吸入中心;card flip swarm prompt"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "三张卡片以侧棱朝向列队"
+        },
+        {
+          "field": "plain_language",
+          "text": "先缓慢绕 Y 轴旋转"
+        },
+        {
+          "field": "plain_language",
+          "text": "再加速吸入中心"
+        },
+        {
+          "field": "plain_language",
+          "text": "碰撞时扩散轻量烟雾"
+        },
+        {
+          "field": "plain_language",
+          "text": "最后标题弹入并稳定"
+        },
+        {
+          "field": "when_to_use",
+          "text": "卡片群翻飞动效提示词"
+        },
+        {
+          "field": "when_to_use",
+          "text": "卡片吸入中心"
+        },
+        {
+          "field": "when_to_use",
+          "text": "card flip swarm prompt"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-stack-and-fan-out",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "九卡扇面序列提示词",
+        "aliases": [
+          "九张卡片扇面",
+          "九卡扇出",
+          "卡片叠起后扇出",
+          "stack fan out"
+        ],
+        "plain_language": "九张卡片从下方加速叠起，再围绕共同锚点展开成扇面；中心卡片抽出描亮，关闭时沿原路径叠回。",
+        "when_to_use": "九张卡片展开扇面提示词;九卡扇出;stack and fan out prompt"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "九张卡片从下方加速叠起"
+        },
+        {
+          "field": "plain_language",
+          "text": "再围绕共同锚点展开成扇面"
+        },
+        {
+          "field": "plain_language",
+          "text": "中心卡片抽出描亮"
+        },
+        {
+          "field": "plain_language",
+          "text": "关闭时沿原路径叠回"
+        },
+        {
+          "field": "when_to_use",
+          "text": "九张卡片展开扇面提示词"
+        },
+        {
+          "field": "when_to_use",
+          "text": "九卡扇出"
+        },
+        {
+          "field": "when_to_use",
+          "text": "stack and fan out prompt"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-three-dimensional-carousel",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "3D 环形轮播提示词",
+        "aliases": [
+          "3D 环形轮播",
+          "八张卡片圆环轮播",
+          "3D 卡片圆环",
+          "3d circular carousel"
+        ],
+        "plain_language": "八张卡片排成 3D 圆环持续旋转并逐步减速；每次停靠点亮前排卡片，同时让卡片文字保持正立。",
+        "when_to_use": "八张卡片3D环形轮播提示词;3D 卡片环旋转;3d circular card carousel prompt"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "八张卡片排成 3D 圆环持续旋转并逐步减速"
+        },
+        {
+          "field": "plain_language",
+          "text": "每次停靠点亮前排卡片"
+        },
+        {
+          "field": "plain_language",
+          "text": "同时让卡片文字保持正立"
+        },
+        {
+          "field": "when_to_use",
+          "text": "八张卡片3D环形轮播提示词"
+        },
+        {
+          "field": "when_to_use",
+          "text": "3D 卡片环旋转"
+        },
+        {
+          "field": "when_to_use",
+          "text": "3d circular card carousel prompt"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-real-time-wave",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "实时示波流线提示词",
+        "aliases": [
+          "实时波形动效",
+          "波形尖峰报警",
+          "实时示波流线",
+          "real-time waveform",
+          "实时曲线超过阈值就标红并暂停"
+        ],
+        "plain_language": "数据曲线从右侧实时写入并从左侧流出；超阈值尖峰变色并标注事件，减速后暂停，保留坐标单位和时间范围。",
+        "when_to_use": "实时波形尖峰报警提示词;示波曲线实时流动;real time waveform animation prompt"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "plain_language",
+          "text": "数据曲线从右侧实时写入并从左侧流出"
+        },
+        {
+          "field": "plain_language",
+          "text": "超阈值尖峰变色并标注事件"
+        },
+        {
+          "field": "plain_language",
+          "text": "减速后暂停"
+        },
+        {
+          "field": "plain_language",
+          "text": "保留坐标单位和时间范围"
+        },
+        {
+          "field": "when_to_use",
+          "text": "实时波形尖峰报警提示词"
+        },
+        {
+          "field": "when_to_use",
+          "text": "示波曲线实时流动"
+        },
+        {
+          "field": "when_to_use",
+          "text": "real time waveform animation prompt"
         }
       ]
     },
