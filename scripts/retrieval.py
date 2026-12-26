@@ -68,6 +68,24 @@ def context_from_file(path, records):
     return value
 
 
+def narrow_shared_examples(found):
+    """Keep a whole example group unless the query singles out members of it."""
+    targeted = set()
+    example_only = {}
+    for key, candidate in found.items():
+        evidence = candidate['evidence']
+        examples = {(key[0], hit['matched_expression']) for hit in evidence if hit['field'] == 'examples'}
+        if not examples:
+            continue
+        if any(hit['field'] != 'examples' for hit in evidence):
+            targeted.update(examples)
+        else:
+            example_only[key] = examples
+    for key, examples in example_only.items():
+        if examples <= targeted:
+            del found[key]
+
+
 def discover_candidates(query, records, routes, context):
     route_by_id = {item['leaf_id']:item for item in routes}
     frequencies = Counter(normalize(word) for route in routes for word in set(route['keywords']))
@@ -146,6 +164,7 @@ def discover_candidates(query, records, routes, context):
                           'score':EVIDENCE_SCORE + score(positive_query(query), [word for _, word in identities]),
                           'match_kind':'source_phrase' if all(hit['field'] in ('plain_language','when_to_use') for hit in evidence) else 'specific',
                           'reason':'Matched authored identity or bounded conjunctive evidence; parameters are not inferred.'}
+    narrow_shared_examples(found)
     for key, feeling in discover_feelings(query, records, context).items():
         if not feeling['scope_confirmed'] or key in found:
             continue

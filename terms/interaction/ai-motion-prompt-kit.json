@@ -355,6 +355,382 @@
       ],
       "prompt": "Render a data-driven waveform that writes in from the right and exits on the left. When a sample crosses an explicit threshold, recolor the peak and annotate the event. Ease into a pause on command while retaining axis units and time range. Use real data or label simulated data clearly; define empty, stale-data, and reduced-motion states.",
       "prompt_language": "en"
+    },
+    {
+      "id": "motion-avatar-stack",
+      "name": "头像叠放",
+      "plain_language": "同伴头像默认重叠排列。点击头像组后依次展开并显示姓名，再点头像组就收回到原来的叠放位置。",
+      "when_to_use": "在有限空间里展示同行成员并按需查看姓名",
+      "parameters": [
+        "头像重叠量",
+        "展开间距",
+        "相邻头像启动间隔"
+      ],
+      "related": [
+        "stack-card-expand",
+        "interruption",
+        "motion-accessibility"
+      ],
+      "constraints": [
+        "按成员 ID 绑定头像和姓名，展开前后顺序不变",
+        "支持键盘切换和读屏获取成员姓名；减少动态时直接切换布局"
+      ],
+      "aliases": [
+        "头像堆叠",
+        "头像组展开",
+        "头像重叠",
+        "叠放头像",
+        "avatar stack"
+      ],
+      "examples": [
+        "松湖周末营"
+      ],
+      "animation_sequence": [
+        "将同伴头像排成一行，后一张遮住前一张的部分边缘",
+        "点击后依次拉开头像，在各自下方显示姓名",
+        "再次点击时隐藏姓名，按原顺序叠回"
+      ],
+      "acceptance": [
+        "松湖周末营 4 人成团，展开后 4 张头像和 4 个姓名一一对应",
+        "展开途中再点可直接收回，不残留姓名或重复头像"
+      ],
+      "prompt": "Show the four Songhu weekend campers as an overlapping avatar row. On tap, spread the avatars one by one and reveal each name below its avatar. Tap again to hide the names and restore the original stack. Reverse from the current positions on a rapid second tap. Support keyboard toggling and an instant reduced-motion layout change.",
+      "prompt_language": "en",
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-avatar-stack-gesture",
+            "all": [
+              [
+                "头像"
+              ],
+              [
+                "叠在一起",
+                "重叠",
+                "展开",
+                "叠起来",
+                "摊开"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "motion-progress-fill",
+      "name": "进度底色",
+      "plain_language": "用底色表示完成比例。勾选清单项让填充前进，取消勾选让填充后退，全部完成时提亮底色。",
+      "when_to_use": "把清单完成进度直接画在卡片背景上",
+      "parameters": [
+        "完成比例 = 已勾选项数 / 总项数",
+        "底色填充宽度 = 卡片可用宽度 × 完成比例",
+        "满格高亮状态"
+      ],
+      "related": [
+        "checkbox-cascade",
+        "interruption",
+        "motion-accessibility"
+      ],
+      "constraints": [
+        "进度从当前勾选集合计算，空清单不填充也不高亮",
+        "同时显示已完成数和总数；减少动态时直接更新宽度"
+      ],
+      "aliases": [
+        "进度填充底色",
+        "checklist progress fill"
+      ],
+      "examples": [
+        "松湖周末营"
+      ],
+      "animation_sequence": [
+        "从卡片起始边缘向末端填充底色",
+        "勾选或取消时从当前宽度过渡到新的比例",
+        "非空清单全部勾选时提亮，取消任一项立即退出高亮"
+      ],
+      "acceptance": [
+        "示例清单完成 2/4 时底色占一半，4/4 时满格提亮，取消一项后回到 75% 且不再高亮"
+      ],
+      "prompt": "Use the packing checklist card background as a progress bar. Derive its width from checked items divided by total items. Advance on check, retreat on uncheck, and brighten only when every item in a nonempty list is checked. Show the count as text. Keep an empty list unfilled and skip interpolation for reduced motion.",
+      "prompt_language": "en",
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-progress-fill-gesture",
+            "all": [
+              [
+                "底色",
+                "背景色",
+                "背景填充"
+              ],
+              [
+                "勾选",
+                "打勾",
+                "完成比例",
+                "完成进度"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "motion-horizontal-accordion",
+      "name": "横向手风琴",
+      "plain_language": "选中卡片变宽，其余卡片同步收窄，整排卡片总宽度不变。等选中卡片展开后再淡入详情。",
+      "when_to_use": "在同一行切换多张行程卡片的详情",
+      "parameters": [
+        "容器可用宽度",
+        "固定卡间距",
+        "收窄卡片的最小宽度",
+        "详情淡入时机"
+      ],
+      "related": [
+        "inline-detail-expand",
+        "interruption",
+        "motion-accessibility"
+      ],
+      "constraints": [
+        "每帧卡片宽度之和加间距总和等于容器内宽",
+        "仅当前卡片的详情可获得焦点；减少动态时直接切换"
+      ],
+      "aliases": [
+        "水平手风琴",
+        "手风琴卡片",
+        "选中卡片变宽",
+        "horizontal accordion"
+      ],
+      "examples": [
+        "松湖周末营"
+      ],
+      "animation_sequence": [
+        "选中一张卡片，隐藏旧详情",
+        "同步增加选中卡片宽度并等量扣减其余卡片的合计宽度",
+        "宽度稳定后才淡入新详情"
+      ],
+      "acceptance": [
+        "切换过程中容器两端不移动且无横向溢出",
+        "快速连续切换时仅最后选中的卡片显示详情"
+      ],
+      "prompt": "Build a fixed-width horizontal accordion for itinerary cards. Widen the selected card while its neighbors shrink in the same frame. Keep the sum of widths and gaps constant throughout. Hide the previous details and fade in the new details only after resizing finishes. Cancel stale reveals on reselection. Provide keyboard selection and instant changes for reduced motion.",
+      "prompt_language": "en",
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-horizontal-accordion-gesture",
+            "all": [
+              [
+                "卡片",
+                "卡牌"
+              ],
+              [
+                "变宽",
+                "撑宽",
+                "收窄"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "motion-component-tray",
+      "name": "组件托盘",
+      "plain_language": "点击总价卡片向下展开明细，展开和收起时总价与按钮保持原位不动。",
+      "when_to_use": "查看费用明细时保持付款操作的位置不变",
+      "parameters": [
+        "固定的总价行和操作按钮",
+        "明细区内容高度",
+        "按费用项求和的总价"
+      ],
+      "related": [
+        "inline-detail-expand",
+        "interruption",
+        "motion-accessibility"
+      ],
+      "constraints": [
+        "明细区放在总价行下方，只改变明细区高度，不对整张卡片做居中缩放",
+        "展开控件与付款按钮独立，键盘可切换并读出展开状态；减少动态时即时开合"
+      ],
+      "aliases": [
+        "总价卡片",
+        "费用托盘",
+        "价格明细托盘",
+        "component tray"
+      ],
+      "examples": [
+        "松湖周末营"
+      ],
+      "example_data": {
+        "group_size": 4,
+        "fees_cny": {
+          "营位费": 320,
+          "装备租赁": 180,
+          "餐食": 140
+        },
+        "total_cny": 640
+      },
+      "animation_sequence": [
+        "收起时显示总价和操作按钮",
+        "点击总价区域，从该行下缘向下展开各项费用",
+        "再次点击向上收回明细，保持总价和按钮的坐标不变"
+      ],
+      "acceptance": [
+        "展开前、展开中和收回后，总价与按钮的屏幕坐标一致",
+        "松湖周末营 4 人成团，营位费 320 元、装备租赁 180 元、餐食 140 元，合计 640 元；切换明细不会触发付款"
+      ],
+      "prompt": "Use the Songhu weekend camp example: a group of four pays ¥640 in total (campsite ¥320, equipment rental ¥180, meals ¥140). Tap the total area to reveal an itemized tray downward. Toggle again to collapse it upward. Keep the total and action button stationary throughout. Separate the toggle from payment, expose its expanded state, and skip motion when requested.",
+      "prompt_language": "en",
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-component-tray-gesture",
+            "all": [
+              [
+                "总价",
+                "费用",
+                "价格"
+              ],
+              [
+                "展开明细",
+                "展开费用明细",
+                "展开价格明细",
+                "拉出明细",
+                "展开账单"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "motion-icon-magnification",
+      "name": "跟手放大",
+      "plain_language": "放大最靠近手指的图标，让两侧图标向外让位。松手选中当前图标后，所有图标恢复原位和原尺寸。",
+      "when_to_use": "在一排图标上滑动预览并松手选择",
+      "parameters": [
+        "图标初始中心坐标",
+        "指尖到各中心的距离",
+        "最大放大比例和相邻图标位移"
+      ],
+      "related": [
+        "follow",
+        "interruption",
+        "motion-accessibility"
+      ],
+      "constraints": [
+        "按未变形的中心点判断最近项，避免图标让位后反复跳选",
+        "键盘可移动焦点并确认；减少动态时用描边代替缩放与位移"
+      ],
+      "aliases": [
+        "图标跟手放大",
+        "图标放大让位",
+        "dock magnification"
+      ],
+      "examples": [
+        "松湖周末营"
+      ],
+      "animation_sequence": [
+        "按下时预览最近的图标，向两侧推开邻项",
+        "滑动时随距离变化交接放大效果，不提交选择",
+        "松手只提交当前项一次，图标归位并保留选中标记"
+      ],
+      "acceptance": [
+        "跨过多个图标后松手，只选中最后一个最近项",
+        "手势取消时全部归位且保留上次选择"
+      ],
+      "prompt": "As a finger glides along the icon row, magnify the icon nearest the finger and move its neighbors aside. Measure distances from the original icon centers. On release, select once and restore every position and size while retaining a selection mark. On cancellation, restore without selecting. Offer keyboard selection and a static highlight for reduced motion.",
+      "prompt_language": "en",
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-icon-magnification-gesture",
+            "all": [
+              [
+                "手指",
+                "指尖",
+                "跟手",
+                "划过",
+                "滑过"
+              ],
+              [
+                "图标"
+              ],
+              [
+                "放大",
+                "变大"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "motion-pull-summary",
+      "name": "下拉摘要",
+      "plain_language": "下拉时摘要跟手展开、列表下移变暗。松手时下拉过半展开摘要，不足一半则让摘要与列表一起回弹。",
+      "when_to_use": "从列表顶部下拉查看行程摘要而不刷新数据",
+      "parameters": [
+        "展开进度 = 下拉距离 / 摘要完整高度，限制在 0 到 1",
+        "松手阈值为完整行程的 50%",
+        "列表偏移量和遮罩透明度"
+      ],
+      "related": [
+        "follow",
+        "threshold",
+        "snap",
+        "motion-accessibility"
+      ],
+      "constraints": [
+        "仅在列表到顶时接管下拉，正常滚动不触发展开",
+        "恰好一半时建议保持手势开始前的状态；取消手势也恢复该状态",
+        "提供可键盘操作的展开按钮，减少动态时直接切换状态"
+      ],
+      "aliases": [
+        "下拉展开摘要",
+        "下拉预览摘要",
+        "摘要跟手展开",
+        "列表下移变暗",
+        "pull to reveal summary"
+      ],
+      "examples": [
+        "松湖周末营"
+      ],
+      "animation_sequence": [
+        "在列表顶部向下拖动，逐步露出摘要",
+        "用同一进度驱动摘要高度、列表下移和变暗程度",
+        "松手时超过一半补全展开，不足一半收回并恢复列表亮度"
+      ],
+      "acceptance": [
+        "从收起状态下拉至 49% 松手应回弹，至 51% 松手应完全展开",
+        "往回拖再松手以释放时的比例为准，收起后列表无残余位移或遮罩"
+      ],
+      "prompt": "At the top of the itinerary list, reveal the summary in proportion to the downward drag. Move the list down and dim it using the same progress. On release above 50% of the full reveal distance, finish opening; below 50%, spring closed and restore the list. At exactly halfway or on cancellation, default to the prior state. Provide a keyboard toggle and instant reduced-motion changes.",
+      "prompt_language": "en",
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-pull-summary-gesture",
+            "all": [
+              [
+                "下拉",
+                "向下拉",
+                "往下拉",
+                "下拽"
+              ],
+              [
+                "摘要",
+                "概要"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      }
     }
   ],
   "keywords": [
@@ -372,7 +748,14 @@
     "3D 环形轮播提示词",
     "实时示波流线提示词",
     "动效提示词结构",
-    "实时曲线超过阈值就标红并暂停"
+    "实时曲线超过阈值就标红并暂停",
+    "头像叠放",
+    "进度底色",
+    "横向手风琴",
+    "组件托盘",
+    "跟手放大",
+    "下拉摘要",
+    "松湖周末营"
   ],
   "default_entry_id": "motion-prompt-framework"
 }

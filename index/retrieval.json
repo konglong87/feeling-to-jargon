@@ -640,6 +640,455 @@
       ]
     },
     {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-avatar-stack",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "头像叠放",
+        "aliases": [
+          "头像堆叠",
+          "头像组展开",
+          "头像重叠",
+          "叠放头像",
+          "avatar stack"
+        ],
+        "plain_language": "同伴头像默认重叠排列。点击头像组后依次展开并显示姓名，再点头像组就收回到原来的叠放位置。",
+        "when_to_use": "在有限空间里展示同行成员并按需查看姓名"
+      },
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-avatar-stack-gesture",
+            "all": [
+              [
+                "头像"
+              ],
+              [
+                "叠在一起",
+                "重叠",
+                "展开",
+                "叠起来",
+                "摊开"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      },
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "examples",
+          "text": "松湖周末营"
+        },
+        {
+          "field": "plain_language",
+          "text": "同伴头像默认重叠排列"
+        },
+        {
+          "field": "plain_language",
+          "text": "点击头像组后依次展开并显示姓名"
+        },
+        {
+          "field": "plain_language",
+          "text": "再点头像组就收回到原来的叠放位置"
+        },
+        {
+          "field": "when_to_use",
+          "text": "在有限空间里展示同行成员并按需查看姓名"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-progress-fill",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "进度底色",
+        "aliases": [
+          "进度填充底色",
+          "checklist progress fill"
+        ],
+        "plain_language": "用底色表示完成比例。勾选清单项让填充前进，取消勾选让填充后退，全部完成时提亮底色。",
+        "when_to_use": "把清单完成进度直接画在卡片背景上"
+      },
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-progress-fill-gesture",
+            "all": [
+              [
+                "底色",
+                "背景色",
+                "背景填充"
+              ],
+              [
+                "勾选",
+                "打勾",
+                "完成比例",
+                "完成进度"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      },
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "examples",
+          "text": "松湖周末营"
+        },
+        {
+          "field": "plain_language",
+          "text": "用底色表示完成比例"
+        },
+        {
+          "field": "plain_language",
+          "text": "勾选清单项让填充前进"
+        },
+        {
+          "field": "plain_language",
+          "text": "取消勾选让填充后退"
+        },
+        {
+          "field": "plain_language",
+          "text": "全部完成时提亮底色"
+        },
+        {
+          "field": "when_to_use",
+          "text": "把清单完成进度直接画在卡片背景上"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-horizontal-accordion",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "横向手风琴",
+        "aliases": [
+          "水平手风琴",
+          "手风琴卡片",
+          "选中卡片变宽",
+          "horizontal accordion"
+        ],
+        "plain_language": "选中卡片变宽，其余卡片同步收窄，整排卡片总宽度不变。等选中卡片展开后再淡入详情。",
+        "when_to_use": "在同一行切换多张行程卡片的详情"
+      },
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-horizontal-accordion-gesture",
+            "all": [
+              [
+                "卡片",
+                "卡牌"
+              ],
+              [
+                "变宽",
+                "撑宽",
+                "收窄"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      },
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "examples",
+          "text": "松湖周末营"
+        },
+        {
+          "field": "plain_language",
+          "text": "选中卡片变宽"
+        },
+        {
+          "field": "plain_language",
+          "text": "其余卡片同步收窄"
+        },
+        {
+          "field": "plain_language",
+          "text": "整排卡片总宽度不变"
+        },
+        {
+          "field": "plain_language",
+          "text": "等选中卡片展开后再淡入详情"
+        },
+        {
+          "field": "when_to_use",
+          "text": "在同一行切换多张行程卡片的详情"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-component-tray",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "组件托盘",
+        "aliases": [
+          "总价卡片",
+          "费用托盘",
+          "价格明细托盘",
+          "component tray"
+        ],
+        "plain_language": "点击总价卡片向下展开明细，展开和收起时总价与按钮保持原位不动。",
+        "when_to_use": "查看费用明细时保持付款操作的位置不变"
+      },
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-component-tray-gesture",
+            "all": [
+              [
+                "总价",
+                "费用",
+                "价格"
+              ],
+              [
+                "展开明细",
+                "展开费用明细",
+                "展开价格明细",
+                "拉出明细",
+                "展开账单"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      },
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "examples",
+          "text": "松湖周末营"
+        },
+        {
+          "field": "plain_language",
+          "text": "点击总价卡片向下展开明细"
+        },
+        {
+          "field": "plain_language",
+          "text": "展开和收起时总价与按钮保持原位不动"
+        },
+        {
+          "field": "when_to_use",
+          "text": "查看费用明细时保持付款操作的位置不变"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-icon-magnification",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "跟手放大",
+        "aliases": [
+          "图标跟手放大",
+          "图标放大让位",
+          "dock magnification"
+        ],
+        "plain_language": "放大最靠近手指的图标，让两侧图标向外让位。松手选中当前图标后，所有图标恢复原位和原尺寸。",
+        "when_to_use": "在一排图标上滑动预览并松手选择"
+      },
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-icon-magnification-gesture",
+            "all": [
+              [
+                "手指",
+                "指尖",
+                "跟手",
+                "划过",
+                "滑过"
+              ],
+              [
+                "图标"
+              ],
+              [
+                "放大",
+                "变大"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      },
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "examples",
+          "text": "松湖周末营"
+        },
+        {
+          "field": "plain_language",
+          "text": "放大最靠近手指的图标"
+        },
+        {
+          "field": "plain_language",
+          "text": "让两侧图标向外让位"
+        },
+        {
+          "field": "plain_language",
+          "text": "松手选中当前图标后"
+        },
+        {
+          "field": "plain_language",
+          "text": "所有图标恢复原位和原尺寸"
+        },
+        {
+          "field": "when_to_use",
+          "text": "在一排图标上滑动预览并松手选择"
+        }
+      ]
+    },
+    {
+      "leaf_id": "ai-motion-prompt-kit",
+      "entry_id": "motion-pull-summary",
+      "path": "terms/interaction/ai-motion-prompt-kit.json",
+      "domain_id": "digital-product-uiux",
+      "subdomain_id": "interaction-motion",
+      "intent_ids": [
+        "design-interaction",
+        "implement-animation",
+        "audit-motion"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "下拉摘要",
+        "aliases": [
+          "下拉展开摘要",
+          "下拉预览摘要",
+          "摘要跟手展开",
+          "列表下移变暗",
+          "pull to reveal summary"
+        ],
+        "plain_language": "下拉时摘要跟手展开、列表下移变暗。松手时下拉过半展开摘要，不足一半则让摘要与列表一起回弹。",
+        "when_to_use": "从列表顶部下拉查看行程摘要而不刷新数据"
+      },
+      "retrieval": {
+        "rules": [
+          {
+            "id": "motion-pull-summary-gesture",
+            "all": [
+              [
+                "下拉",
+                "向下拉",
+                "往下拉",
+                "下拽"
+              ],
+              [
+                "摘要",
+                "概要"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      },
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "examples",
+          "text": "松湖周末营"
+        },
+        {
+          "field": "plain_language",
+          "text": "下拉时摘要跟手展开"
+        },
+        {
+          "field": "plain_language",
+          "text": "列表下移变暗"
+        },
+        {
+          "field": "plain_language",
+          "text": "松手时下拉过半展开摘要"
+        },
+        {
+          "field": "plain_language",
+          "text": "不足一半则让摘要与列表一起回弹"
+        },
+        {
+          "field": "when_to_use",
+          "text": "从列表顶部下拉查看行程摘要而不刷新数据"
+        }
+      ]
+    },
+    {
       "leaf_id": "availability-patterns",
       "entry_id": "availability-patterns",
       "path": "terms/software-engineering/availability-patterns.json",
