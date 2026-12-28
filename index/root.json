@@ -160,6 +160,14 @@
       "package_status": "indexed",
       "subdomain_index": "index/domains/workplace-communication.json",
       "loading_hint": "先匹配子域，再读取最小叶子包"
+    },
+    {
+      "domain_id": "music-creation",
+      "title": "音乐创作",
+      "description": "音乐风格、节奏、人声、编曲与生成提示词；逐步补充不同曲风知识",
+      "package_status": "progressive_only",
+      "subdomain_index": "index/domains/music-creation.json",
+      "loading_hint": "先匹配子域，再读取最小叶子包"
     }
   ],
   "loading_policy": {

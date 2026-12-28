@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "subdomain_id": "hip-hop-prompt",
+  "domain_id": "music-creation",
+  "intents": [
+    {
+      "id": "write-music-prompt",
+      "action": "编写",
+      "object": "嘻哈音乐提示词",
+      "leaf_refs": [
+        "hip-hop-groove-flow"
+      ]
+    }
+  ]
+}

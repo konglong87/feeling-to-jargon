@@ -975,6 +975,31 @@
       "provider": "GSAP"
     },
     {
+      "leaf_id": "hip-hop-groove-flow",
+      "title": "嘻哈律动、Pocket 与 Flow 提示词",
+      "keywords": [
+        "嘻哈律动",
+        "嘻哈 flow",
+        "hip-hop groove",
+        "boom-bap 提示词",
+        "说唱人声节奏",
+        "pocket 提示词",
+        "flow 提示词",
+        "嘻哈律动、Pocket 与 Flow 提示词",
+        "hip-hop-groove-flow"
+      ],
+      "path": "terms/music-prompt/hip-hop-groove-flow.json",
+      "domain_id": "music-creation",
+      "subdomain_id": "hip-hop-prompt",
+      "knowledge_type": "template",
+      "entry_count": 1,
+      "intent_ids": [
+        "write-music-prompt"
+      ],
+      "scope": "general",
+      "do_not_generalize": false
+    },
+    {
       "leaf_id": "icon-morph",
       "title": "图标变形",
       "keywords": [

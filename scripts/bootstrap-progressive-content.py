@@ -110,6 +110,9 @@ domain_specs = {
         ("animation-tool-adapter", "动画工具适配", "GSAP 等动画工具的实现边界"),
         ("3d-web-interface", "3D Web 界面", "实时 3D 和 GPU 视觉界面"),
     ],
+    "music-creation": [
+        ("hip-hop-prompt", "嘻哈提示词", "律动、鼓组、人声节奏和生成提示词"),
+    ],
     "ai-aigc-meta-skills": [
         ("image-prompt", "图像提示词", "主体、材质、光线和构图"),
         ("video-prompt", "视频提示词", "镜头、运动、声音和节奏"),
@@ -167,6 +170,7 @@ intent_defaults = {
     "character-ip": [("generate-character", "生成", "角色 IP"), ("extend-character", "延展", "角色周边")],
     "image-prompt": [("write-image-prompt", "编写", "图像提示词"), ("audit-image-prompt", "检查", "图像提示词")],
     "video-prompt": [("write-video-prompt", "编写", "视频提示词"), ("audit-video-prompt", "检查", "视频提示词")],
+    "hip-hop-prompt": [("write-music-prompt", "编写", "嘻哈音乐提示词")],
     "material-style": [("write-image-prompt", "编写", "材质提示词")],
     "camera-language": [("write-image-prompt", "编写", "镜头语言"), ("write-video-prompt", "编写", "镜头语言")],
     "composition": [("write-image-prompt", "编写", "构图语言"), ("audit-image-prompt", "检查", "构图语言")],

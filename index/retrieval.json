@@ -3148,6 +3148,155 @@
       ]
     },
     {
+      "leaf_id": "hip-hop-groove-flow",
+      "entry_id": "hip-hop-groove-flow",
+      "path": "terms/music-prompt/hip-hop-groove-flow.json",
+      "domain_id": "music-creation",
+      "subdomain_id": "hip-hop-prompt",
+      "intent_ids": [
+        "write-music-prompt"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "Swing / Pocket / Flow 节奏提示词",
+        "aliases": [
+          "swing pocket flow 区别",
+          "嘻哈 swing 提示词",
+          "说唱 pocket 怎么写",
+          "rap flow 提示词",
+          "laid-back pocket",
+          "head-nodding pocket",
+          "behind the beat",
+          "紧贴拍子说唱",
+          "嘻哈松弛感",
+          "flow 密度和对齐方式",
+          "light swing",
+          "heavy swing",
+          "90s hip-hop swing",
+          "MPC unquantized swing",
+          "pocket",
+          "rap pocket",
+          "flow",
+          "rap flow",
+          "laid-back pocket",
+          "slightly behind the beat",
+          "tight pocket",
+          "locked to the grid",
+          "sparse pocket",
+          "conversational flow",
+          "fast fluid articulate flow",
+          "syncopated flow",
+          "double-time pockets",
+          "brief double-time bursts",
+          "dense hi-hat rolls",
+          "open bars for a conversational rap vocal",
+          "head-nod swing",
+          "让人声稍微落在拍子后面",
+          "密集 hi-hat 不要盖住人声",
+          "人声落在拍子后面",
+          "鼓给人声留空隙",
+          "嘻哈松弛律动",
+          "嘻哈摇摆律动",
+          "Boom-bap 摇摆感"
+        ],
+        "plain_language": "嘻哈提示词中 swing、pocket 和 flow 相互影响，但不应当作同义词。Swing 描述细分节奏的摇摆倾向；pocket 常指 groove/律动感，在可执行提示词中可进一步写清鼓与人声相对拍点的落位和留白；flow 描述人声的音节密度、重音、停顿、咬字与节奏句法。与其只写抽象的“摇摆、流畅”，不如描述具体位置、密度和演绎线索。",
+        "when_to_use": "生成嘻哈或说唱时，需要具体控制松弛/贴拍的人声、鼓组留白、切分、语速或段落律动对比"
+      },
+      "retrieval": {},
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "examples",
+          "text": "hip-hop, 90s boom-bap feel, head-nodding pocket, sparse kick, dry snare, light swing, laid-back vocal slightly behind the beat, conversational flow, pauses matter, minimal melody, space for vocals"
+        },
+        {
+          "field": "examples",
+          "text": "modern rap, tight pocket, fast and articulate flow, precise enunciation, strong breath control, punchy kick, crisp snare, dense hi-hat rolls in the hook, clean mix"
+        },
+        {
+          "field": "examples",
+          "text": "[Verse: laid-back pocket, conversational flow, sparse drums, slightly behind the beat] [Chorus: tight pocket, locked to the grid, denser hats, more assertive delivery]"
+        },
+        {
+          "field": "plain_language",
+          "text": "嘻哈提示词中 swing"
+        },
+        {
+          "field": "plain_language",
+          "text": "pocket 和 flow 相互影响"
+        },
+        {
+          "field": "plain_language",
+          "text": "但不应当作同义词"
+        },
+        {
+          "field": "plain_language",
+          "text": "Swing 描述细分节奏的摇摆倾向"
+        },
+        {
+          "field": "plain_language",
+          "text": "pocket 常指 groove"
+        },
+        {
+          "field": "plain_language",
+          "text": "律动感"
+        },
+        {
+          "field": "plain_language",
+          "text": "在可执行提示词中可进一步写清鼓与人声相对拍点的落位和留白"
+        },
+        {
+          "field": "plain_language",
+          "text": "flow 描述人声的音节密度"
+        },
+        {
+          "field": "plain_language",
+          "text": "咬字与节奏句法"
+        },
+        {
+          "field": "plain_language",
+          "text": "与其只写抽象的“摇摆"
+        },
+        {
+          "field": "plain_language",
+          "text": "流畅”"
+        },
+        {
+          "field": "plain_language",
+          "text": "不如描述具体位置"
+        },
+        {
+          "field": "plain_language",
+          "text": "密度和演绎线索"
+        },
+        {
+          "field": "when_to_use",
+          "text": "生成嘻哈或说唱时"
+        },
+        {
+          "field": "when_to_use",
+          "text": "需要具体控制松弛"
+        },
+        {
+          "field": "when_to_use",
+          "text": "贴拍的人声"
+        },
+        {
+          "field": "when_to_use",
+          "text": "鼓组留白"
+        },
+        {
+          "field": "when_to_use",
+          "text": "语速或段落律动对比"
+        }
+      ]
+    },
+    {
       "leaf_id": "icon-morph",
       "entry_id": "icon-morph",
       "path": "terms/interaction/continuous/icon-morph.json",

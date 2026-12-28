@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "domain_id": "music-creation",
+  "subdomains": [
+    {
+      "subdomain_id": "hip-hop-prompt",
+      "title": "嘻哈提示词",
+      "description": "律动、鼓组、人声节奏和生成提示词",
+      "intent_index": "index/intents/music-creation/hip-hop-prompt.json",
+      "leaf_count": 1,
+      "status": "published"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "leaf_id": "hip-hop-groove-flow",
+  "domain_id": "music-creation",
+  "subdomain_id": "hip-hop-prompt",
+  "title": "嘻哈律动、Pocket 与 Flow 提示词",
+  "knowledge_type": "template",
+  "scope": "general",
+  "status": "published",
+  "intent_ids": [
+    "write-music-prompt"
+  ],
+  "keywords": [
+    "嘻哈律动",
+    "嘻哈 flow",
+    "hip-hop groove",
+    "boom-bap 提示词",
+    "说唱人声节奏",
+    "pocket 提示词",
+    "flow 提示词"
+  ],
+  "entries": [
+    {
+      "id": "hip-hop-groove-flow",
+      "name": "Swing / Pocket / Flow 节奏提示词",
+      "plain_language": "嘻哈提示词中 swing、pocket 和 flow 相互影响，但不应当作同义词。Swing 描述细分节奏的摇摆倾向；pocket 常指 groove/律动感，在可执行提示词中可进一步写清鼓与人声相对拍点的落位和留白；flow 描述人声的音节密度、重音、停顿、咬字与节奏句法。与其只写抽象的“摇摆、流畅”，不如描述具体位置、密度和演绎线索。",
+      "when_to_use": "生成嘻哈或说唱时，需要具体控制松弛/贴拍的人声、鼓组留白、切分、语速或段落律动对比",
+      "parameters": [
+        "Swing：light swing / heavy swing / straight feel；作为整体或细分节奏倾向，不承诺生成器会采用特定量化比例",
+        "Pocket：laid-back pocket / slightly behind the beat / tight pocket / locked to the grid",
+        "鼓组密度：sparse kick / dry snare / open bars for a conversational rap vocal / dense hi-hat rolls",
+        "Flow：conversational / fast and articulate / syncopated / brief double-time bursts / sparse phrasing",
+        "咬字与呼吸：precise enunciation / strong breath control / fewer syllables, longer gaps",
+        "编曲空间：minimal melody / space for vocals / pauses matter",
+        "迭代策略：一次只改变 swing、落位、音节密度、速度、鼓组密度中的一个主变量，再试听比较"
+      ],
+      "related": [
+        "video-direction",
+        "motion-language"
+      ],
+      "constraints": [
+        "不要把 swing、pocket、flow 当成同义词：它们分别描述节奏细分倾向、声部落位/空间关系、人声句法与演绎",
+        "“behind the beat”与“locked to the grid”方向相反，不要在同一段同一声部同时要求两者；可明确分配到不同段落",
+        "fast 不等于流畅；若要快而清晰，明确 fast, fluid, articulate flow 与 precise enunciation；若要松弛，明确 conversational flow、留白和落位",
+        "dense hi-hat rolls 会增加高频节奏活动，也可能挤压人声留白；明确它服务的段落，并给主唱留空间",
+        "90s hip-hop swing、MPC unquantized swing 等是风格/制作语境提示，不是生成模型必然实现某个硬件或精确时序的保证",
+        "BPM、具体 swing 百分比、模型控制能力按创作需要与所用工具核验；不要把示例值当作通用规则",
+        "所有示例都是新写的通用提示词片段，不引用或仿写具体歌曲、歌词、独特旋律或特定艺人表达"
+      ],
+      "aliases": [
+        "swing pocket flow 区别",
+        "嘻哈 swing 提示词",
+        "说唱 pocket 怎么写",
+        "rap flow 提示词",
+        "laid-back pocket",
+        "head-nodding pocket",
+        "behind the beat",
+        "紧贴拍子说唱",
+        "嘻哈松弛感",
+        "flow 密度和对齐方式",
+        "light swing",
+        "heavy swing",
+        "90s hip-hop swing",
+        "MPC unquantized swing",
+        "pocket",
+        "rap pocket",
+        "flow",
+        "rap flow",
+        "laid-back pocket",
+        "slightly behind the beat",
+        "tight pocket",
+        "locked to the grid",
+        "sparse pocket",
+        "conversational flow",
+        "fast fluid articulate flow",
+        "syncopated flow",
+        "double-time pockets",
+        "brief double-time bursts",
+        "dense hi-hat rolls",
+        "open bars for a conversational rap vocal",
+        "head-nod swing",
+        "让人声稍微落在拍子后面",
+        "密集 hi-hat 不要盖住人声",
+        "人声落在拍子后面",
+        "鼓给人声留空隙",
+        "嘻哈松弛律动",
+        "嘻哈摇摆律动",
+        "Boom-bap 摇摆感"
+      ],
+      "concepts": [
+        {
+          "term": "Swing / 摇摆倾向",
+          "function": "提示节奏细分有轻重或长短倾斜感；可写 light swing、heavy swing 或 straight feel，仍需试听判断模型实际输出。"
+        },
+        {
+          "term": "Pocket / 律动落位与空间",
+          "function": "Pocket 与 groove 的感觉关联紧密；在可执行提示词里，把目标拆成鼓/人声相对拍点的位置、声部之间的空间和留白，例如 laid-back、slightly behind the beat 或 tight/locked to the grid。"
+        },
+        {
+          "term": "Flow / 人声节奏句法",
+          "function": "说明人声如何组织音节密度、重音、切分、停顿、咬字与段落变化；可写 conversational、syncopated、fast and articulate 或 brief double-time bursts。"
+        }
+      ],
+      "prompt_sections": {
+        "groove_and_drums": [
+          "hip-hop",
+          "90s boom-bap feel",
+          "head-nodding pocket",
+          "sparse kick",
+          "dry snare",
+          "leave open bars for the vocal"
+        ],
+        "vocal_placement": [
+          "laid-back pocket",
+          "slightly behind the beat",
+          "tight pocket",
+          "locked to the grid"
+        ],
+        "flow_and_delivery": [
+          "conversational flow",
+          "precise enunciation",
+          "strong breath control",
+          "syncopated phrasing",
+          "brief double-time bursts",
+          "pauses matter"
+        ],
+        "arrangement_space": [
+          "minimal melody",
+          "space for vocals",
+          "vary cadence every 4–8 bars",
+          "use denser hats only in the chorus"
+        ]
+      },
+      "examples": [
+        "hip-hop, 90s boom-bap feel, head-nodding pocket, sparse kick, dry snare, light swing, laid-back vocal slightly behind the beat, conversational flow, pauses matter, minimal melody, space for vocals",
+        "modern rap, tight pocket, fast and articulate flow, precise enunciation, strong breath control, punchy kick, crisp snare, dense hi-hat rolls in the hook, clean mix",
+        "[Verse: laid-back pocket, conversational flow, sparse drums, slightly behind the beat] [Chorus: tight pocket, locked to the grid, denser hats, more assertive delivery]"
+      ],
+      "iteration_protocol": [
+        "先定底层律动和鼓组密度，试听主拍是否清楚且给人声留位",
+        "再只改变人声落位（behind the beat 或 locked to the grid），对比松紧",
+        "最后只调整一种 flow 维度：音节密度、切分、咬字、停顿或局部 double-time",
+        "记录每版改动并试听整段；若变拥挤，先减少音节或配器，不要同时继续加速和加密"
+      ],
+      "acceptance": [
+        "提示词分别写清 swing 倾向、pocket 落位/留白、flow 的音节或演绎特征，或明确哪些维度不需要变化",
+        "同一声部同一段没有同时要求 behind the beat 与 locked to the grid",
+        "人声咬字可辨、停顿和鼓组留白仍可听见；若目标为密集 hats，主唱依然不过度拥挤",
+        "段落对比通过明确标注 Verse/Chorus 等范围实现，BPM 是否变化另行说明，不暗示 double-time 必须改变底层 BPM",
+        "最终选择基于试听结果，而非仅凭模型是否复述了提示词"
+      ],
+      "sources": [
+        {
+          "title": "Suno Music Glossary",
+          "publisher": "Suno Help Center",
+          "url": "https://help.suno.com/en/articles/9010177",
+          "use": "groove 与 pocket 词义核对；不作为模型控制精度保证"
+        },
+        {
+          "title": "Hip Hop Music",
+          "publisher": "Suno Music Library",
+          "url": "https://suno.com/music-library/genres/hip-hop",
+          "use": "嘻哈鼓组、人声留白及编曲描述参考；页面例子不代表普遍规则"
+        }
+      ]
+    }
+  ]
+}
