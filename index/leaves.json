@@ -1642,7 +1642,7 @@
         "audit-video-prompt"
       ],
       "scope": "general",
-      "entry_count": 1,
+      "entry_count": 2,
       "do_not_generalize": false
     }
   ]

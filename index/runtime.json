@@ -2213,7 +2213,7 @@
       "domain_id": "ai-aigc-meta-skills",
       "subdomain_id": "video-prompt",
       "knowledge_type": "template",
-      "entry_count": 1,
+      "entry_count": 2,
       "intent_ids": [
         "write-video-prompt",
         "audit-video-prompt"

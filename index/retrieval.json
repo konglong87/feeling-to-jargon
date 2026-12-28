@@ -6810,6 +6810,127 @@
           "text": "文生视频和分镜生成"
         }
       ]
+    },
+    {
+      "leaf_id": "video-direction",
+      "entry_id": "short-video-five-step-sop",
+      "path": "terms/video-prompt/video-direction.json",
+      "domain_id": "ai-aigc-meta-skills",
+      "subdomain_id": "video-prompt",
+      "intent_ids": [
+        "write-video-prompt",
+        "audit-video-prompt"
+      ],
+      "scope": "general",
+      "provider": null,
+      "fields": {
+        "name": "短视频五步制作 SOP",
+        "aliases": [
+          "AI短视频制作流程",
+          "AI视频五步法",
+          "短剧AI制作SOP",
+          "视频生成工作流",
+          "从剧本到剪辑的AI视频流程",
+          "AI短视频怎么做",
+          "视频提示词分段流程"
+        ],
+        "plain_language": "按“剧本→图片资产→分段提示词→视频生成→后期验收”推进短视频制作。剧本输出具体场景、人物、动作与台词；统一引用角色和场景图片名；每段约 10 秒并固定风格、资产引用、动作表情、镜头景别和无字幕无水印约束；生成前按角色/场景/道具整理资产；剪辑后检查口型、穿帮和字幕。",
+        "when_to_use": "新手从故事构思到 AI 短视频剪辑交付，需要一套可执行且能减少人物与场景漂移的流程"
+      },
+      "retrieval": {
+        "rules": [
+          {
+            "id": "video-five-step-workflow",
+            "all": [
+              [
+                "剧本",
+                "剧本到成片",
+                "故事梗概"
+              ],
+              [
+                "AI视频",
+                "短视频",
+                "视频生成",
+                "视频制作",
+                "剪辑",
+                "提示词"
+              ]
+            ],
+            "role": "explicit"
+          }
+        ]
+      },
+      "source_question": [],
+      "reusable_fields": [],
+      "contract_ref": null,
+      "composition": {},
+      "required_fields": [],
+      "search_phrases": [
+        {
+          "field": "examples",
+          "text": "我完全是新手，按剧本、图片、提示词、生成、后期教我做 AI 短视频"
+        },
+        {
+          "field": "examples",
+          "text": "帮我把短剧拆成每段约 10 秒的提示词，统一引用角色和场景图片名"
+        },
+        {
+          "field": "plain_language",
+          "text": "按“剧本→图片资产→分段提示词→视频生成→后期验收”推进短视频制作"
+        },
+        {
+          "field": "plain_language",
+          "text": "剧本输出具体场景"
+        },
+        {
+          "field": "plain_language",
+          "text": "动作与台词"
+        },
+        {
+          "field": "plain_language",
+          "text": "统一引用角色和场景图片名"
+        },
+        {
+          "field": "plain_language",
+          "text": "每段约 10 秒并固定风格"
+        },
+        {
+          "field": "plain_language",
+          "text": "资产引用"
+        },
+        {
+          "field": "plain_language",
+          "text": "动作表情"
+        },
+        {
+          "field": "plain_language",
+          "text": "镜头景别和无字幕无水印约束"
+        },
+        {
+          "field": "plain_language",
+          "text": "生成前按角色"
+        },
+        {
+          "field": "plain_language",
+          "text": "道具整理资产"
+        },
+        {
+          "field": "plain_language",
+          "text": "剪辑后检查口型"
+        },
+        {
+          "field": "plain_language",
+          "text": "穿帮和字幕"
+        },
+        {
+          "field": "when_to_use",
+          "text": "新手从故事构思到 AI 短视频剪辑交付"
+        },
+        {
+          "field": "when_to_use",
+          "text": "需要一套可执行且能减少人物与场景漂移的流程"
+        }
+      ]
     }
   ],
   "scenarios": [
