@@ -1,0 +1,9 @@
+Use case: infographic-diagram
+Asset type: quiet visual foundation for a vertical Chinese music-learning infographic, 2:3 portrait
+Primary request: create one cohesive, elegant study-poster illustration about rhythmic placement in rap; leave generous clean whitespace where exact Chinese labels and explanations will be typeset later
+Scene/backdrop: warm ivory notebook-paper background, very subtle paper grain, three clear horizontal study zones with ample negative space
+Subject: simple original music-learning diagrams only: a clean beat grid with kick and snare markers, straight versus lightly swung subdivisions, vocal syllable dots exactly on the grid versus slightly behind it, a short 4-bar timeline; convey rhythm without writing text
+Style/medium: polished editorial learning infographic, friendly hand-drawn accents combined with precise vector-like music diagrams, similar in spirit to a modern AI study guide but no copied branding
+Composition/framing: 1024x1536 portrait page, calm top title area, broad middle diagram area and 3 distinct lower cards; balanced margins; do not fill the whitespace with decorations
+Color palette: deep navy, muted teal, warm orange, soft cream, restrained green
+Constraints: NO text, NO letters, NO numbers, NO words, NO logos, NO watermark; no song notation or recognizable melody; generic rhythmic marks only; keep all marks abstract and original

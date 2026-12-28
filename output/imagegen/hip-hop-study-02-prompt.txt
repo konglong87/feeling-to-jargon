@@ -1,0 +1,9 @@
+Use case: infographic-diagram
+Asset type: quiet visual foundation for page two of a vertical Chinese music-learning infographic, 2:3 portrait
+Primary request: create a cohesive editorial study-poster illustration for hip-hop production vocabulary; leave generous clean whitespace for precise labels and text to be typeset later
+Scene/backdrop: warm ivory paper, very subtle grain, four separated modular horizontal panels
+Subject: original simple illustrations showing (1) a drum kit and sampler with sparse kick/snare versus denser hi-hat, (2) a close microphone and breathing-space motif, (3) piano keys and a small string ensemble swelling toward a chorus, (4) a simple energy line growing across a song timeline; visuals are conceptual, not a real song score
+Style/medium: modern study-guide infographic, hand-drawn editorial details plus clean vector-like diagram shapes, clear and approachable, not a music app screenshot
+Composition/framing: 1024x1536 portrait, clear header area, four modular content bands with wide whitespace beside each icon illustration, strong hierarchy and readable negative space
+Color palette: warm cream, navy, muted teal, small orange accents and soft sage green
+Constraints: absolutely NO text, letters, words, numbers, logos, or watermark; no recognizable melody, no lyric text, no real artist likeness; keep icons and rhythm symbols original and generic

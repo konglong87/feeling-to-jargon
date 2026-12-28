@@ -1,0 +1,9 @@
+Use case: infographic-diagram
+Asset type: quiet visual foundation for the final page of a vertical Chinese music-learning infographic, 2:3 portrait
+Primary request: create a polished final study-poster illustration for a generic hip-hop and punk fusion prompt recipe; leave large uncluttered areas for exact text to be typeset later
+Scene/backdrop: warm ivory paper with subtle grain, editorial notebook study-guide aesthetic
+Subject: an original non-celebrity rehearsal-room illustration: a rapper near a microphone, a punk guitarist with a distorted electric guitar, live drum kit and compact sampler; below them a simple blank section timeline with distinct intro, verse, pre-chorus, chorus, verse, chorus, outro blocks; depict dynamics rising from restrained verse to energetic chorus without musical notation
+Style/medium: tasteful modern educational infographic, limited palette, graphic illustration with precise clean diagram accents, similar in spirit to an AI study guide but no copied branding
+Composition/framing: 1024x1536 portrait, clean title zone, central ensemble illustration, clearly separated lower zones for prompt skeleton and checklist; ample margins and whitespace
+Color palette: navy, muted teal, rust orange, warm cream, a restrained electric-lime accent
+Constraints: absolutely NO text, letters, words, numbers, logos, watermark, recognizable musician/artist likeness, song lyrics, melody notation or album imagery; generic original music imagery only
